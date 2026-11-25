@@ -59,8 +59,14 @@ import {
 /** Локальная копия index.PROVIDER (без циклического импорта). */
 const PING_PROVIDER = "wormsoft";
 
-/** Модель пинга: самая дешёвая без бейджа "на пенсии" (D-002). */
-export const PING_MODEL = "openai/gpt-oss:20b";
+/**
+ * Модель пинга: самая дешёвая без бейджа "на пенсии" (D-002).
+ * 2026-11-25: openai/gpt-oss:20b снята с шлюза (500 "Unknown error"),
+ * дефолт переключён на живую дешёвую модель (замер 2026-11-25: ~0.6 с);
+ * на случай её смерти работает фолбэк-цепочка по живым моделям из
+ * models.json (spec 019 D-002).
+ */
+export const PING_MODEL = "zai/glm-5.3-flash:NVFP4";
 /** Фолбэк-модель при модель-ошибке (400/404/422) на основную (D-002). */
 export const PING_FALLBACK_MODEL = "wormsoft/agent/low";
 /** Макс. живых моделей провайдера в цепочке фолбэков (spec 019 D-002). */
@@ -414,15 +420,19 @@ export async function sendPing(
     return finish(a, useMode, primary);
   }
 
-  // 2. Модель-ошибка (400/404/422) -> цепочка фолбэков (spec 019 D-002:
+  // 2. Модель-ошибка (400/404/422/500) -> цепочка фолбэков (spec 019 D-002:
   // больше НЕ зависит от кэшированных mode/model — инцидент 2026-11-10:
   // закэшированная мёртвая модель openai/gpt-oss:20b блокировала фолбэк,
-  // 23 раза HTTP 404 за ночь, все сбросы слепые):
+  // 23 раза HTTP 404 за ночь, все сбросы слепые).
+  // 500 добавлен 2026-11-25: шлюз отвечает HTTP 500 "Unknown error" на
+  // несуществующую модель (инцидент с openai/gpt-oss:20b), поэтому 500 на
+  // попытке с конкретной моделью трактуется как кандидат в модель-ошибку;
+  // если вся цепочка фолбэков тоже 500 -- исход всё равно infra (шаг 4).
   //     primary -> PING_FALLBACK_MODEL -> живые модели провайдера
   //     (самые дешёвые из models.json, до PING_LIVE_FALLBACK_LIMIT штук).
   // Успешный фолбэк закрепляется вызывающим кодом в state.ping.model
   // (recordAutoResult пишет res.model) — самовосстановление без новых полей.
-  const modelErr = a.kind === "status" && [400, 404, 422].includes(a.status);
+  const modelErr = a.kind === "status" && [400, 404, 422, 500].includes(a.status);
   if (modelErr) {
     const exclude = [primary, PING_MODEL];
     const chain = [PING_FALLBACK_MODEL]
