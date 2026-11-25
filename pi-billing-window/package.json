@@ -13,13 +13,17 @@
     "proper-lockfile": "^4.1.2"
   },
   "devDependencies": {
+    "@earendil-works/pi-coding-agent": "^1.6.0",
     "@types/node": "^26.4.0",
     "@types/proper-lockfile": "^4.1.4",
     "tsx": "^4.23.12",
     "typescript": "^7.0.2"
   },
   "pi": {
-    "extension": "./src/index.ts"
+    "extension": "./src/index.ts",
+    "extensions": [
+      "./src/index.ts"
+    ]
   },
   "allowScripts": {
     "esbuild@0.28.2": true

@@ -10,10 +10,7 @@
     "skipLibCheck": true,
     "noEmit": true,
     "resolveJsonModule": true,
-    "types": ["node"],
-    "paths": {
-      "@earendil-works/pi-coding-agent": ["C:/Users/r.edokov/.pi/agent/install/releases/1.3.0/node_modules/@earendil-works/pi-coding-agent"]
-    }
+    "types": ["node"]
   },
   "include": ["src/**/*.ts", "tests/**/*.mts"]
 }
