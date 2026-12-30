@@ -1,0 +1,1138 @@
+{
+ "root": "/home/redokov/.pi/agent/sessions",
+ "days": 30.0,
+ "files": 354,
+ "sessions": 354,
+ "one_c_sessions": 178,
+ "one_c_zero_skill": 160,
+ "tools": {
+  "bash": 13251,
+  "read": 2467,
+  "edit": 611,
+  "write": 410,
+  "grep": 324,
+  "mcp": 303,
+  "Agent": 263,
+  "mcp__bsl_platform_context": 135,
+  "get_subagent_result": 92,
+  "mcp__bsl_ls": 66,
+  "mcp__rlm_tools_bsl": 55,
+  "steer_subagent": 20,
+  "ls": 20,
+  "find": 14,
+  "mcp__v8std": 10,
+  "SubagentWorkflow": 6,
+  "web-checker": 1
+ },
+ "tool_err": {
+  "bash": 904,
+  "edit": 114,
+  "mcp": 113,
+  "read": 63,
+  "mcp__bsl_ls": 43,
+  "mcp__bsl_platform_context": 42,
+  "mcp__rlm_tools_bsl": 9,
+  "grep": 4,
+  "get_subagent_result": 2,
+  "mcp__v8std": 1,
+  "web-checker": 1,
+  "steer_subagent": 1
+ },
+ "mcp": {
+  "bsl_platform_context/?": {
+   "calls": 135,
+   "ok": 93,
+   "err": 42,
+   "repeated": 0,
+   "fallback_bash": 12,
+   "sessions": 24,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: query (string) *required*",
+     13
+    ],
+    [
+     "Failed to call tool: data/type must be string Expected parameters: query (string) *required* - Поисковый за",
+     9
+    ],
+    [
+     "Failed to call tool: data must have required property 'type', data must have required property 'limit' Expect",
+     5
+    ]
+   ]
+  },
+  "?/?": {
+   "calls": 83,
+   "ok": 82,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 34,
+   "top_err": [
+    [
+     "Tool \"1\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: bsl-ls_bsl_analyze, bsl-platform-conte",
+     1
+    ]
+   ]
+  },
+  "bsl_ls/?": {
+   "calls": 66,
+   "ok": 23,
+   "err": 43,
+   "repeated": 1,
+   "fallback_bash": 33,
+   "sessions": 21,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: src (string) *required* max_issues (integer) ",
+     27
+    ],
+    [
+     "Failed to call tool: data must have required property 'src' Expected parameters: src (string) *required* ",
+     5
+    ],
+    [
+     "Failed to call tool: data/severities must be string Expected parameters: src (string) *required* max_issu",
+     4
+    ]
+   ]
+  },
+  "rlm_tools_bsl/?": {
+   "calls": 55,
+   "ok": 46,
+   "err": 9,
+   "repeated": 0,
+   "fallback_bash": 6,
+   "sessions": 10,
+   "top_err": [
+    [
+     "{\"stdout\": \"\\n... [execution terminated after timeout; partial output]\", \"error\": \"TimeoutError: Execution tim",
+     3
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: query (string) *required* domains - Ключи: до",
+     3
+    ],
+    [
+     "Failed to call tool: data/detail_level must be equal to one of the allowed values Expected parameters: sess",
+     1
+    ]
+   ]
+  },
+  "?/bsl-ls_bsl_analyze": {
+   "calls": 35,
+   "ok": 11,
+   "err": 24,
+   "repeated": 2,
+   "fallback_bash": 22,
+   "sessions": 10,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: src (string) *required* max_issues (integer) ",
+     20
+    ],
+    [
+     "Failed to call tool: data/severities must be string Expected parameters: src (string) *required* max_issu",
+     3
+    ],
+    [
+     "[bsl-ls] файлов: 1; по важности: {'Error': 8, 'Information': 15, 'Hint': 102, 'Warning': 1}; фильтр=['error', ",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_getMember": {
+   "calls": 29,
+   "ok": 23,
+   "err": 6,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 8,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: typeName (string) *required* - Имя типа 1С. При",
+     4
+    ],
+    [
+     "Failed to call tool: data must have required property 'typeName', data must have required property 'memberName",
+     2
+    ]
+   ]
+  },
+  "bsl-platform-context/?": {
+   "calls": 23,
+   "ok": 8,
+   "err": 15,
+   "repeated": 0,
+   "fallback_bash": 7,
+   "sessions": 19,
+   "top_err": [
+    [
+     "bsl-platform-context (5 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"bsl-platform-contex",
+     15
+    ]
+   ]
+  },
+  "bsl-ls/?": {
+   "calls": 20,
+   "ok": 5,
+   "err": 15,
+   "repeated": 0,
+   "fallback_bash": 10,
+   "sessions": 20,
+   "top_err": [
+    [
+     "bsl-ls (2 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"bsl-ls\" }) to connect)): Descript",
+     15
+    ]
+   ]
+  },
+  "rlm-tools-bsl/?": {
+   "calls": 20,
+   "ok": 2,
+   "err": 18,
+   "repeated": 0,
+   "fallback_bash": 4,
+   "sessions": 19,
+   "top_err": [
+    [
+     "rlm-tools-bsl (6 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"rlm-tools-bsl\" }) to conne",
+     18
+    ]
+   ]
+  },
+  "v8std/?": {
+   "calls": 20,
+   "ok": 10,
+   "err": 10,
+   "repeated": 0,
+   "fallback_bash": 6,
+   "sessions": 12,
+   "top_err": [
+    [
+     "v8std (5 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"v8std\" }) to connect)): - v8std_s",
+     9
+    ],
+    [
+     "Tool \"search\" not found. Server \"v8std\" has: v8std_search, v8std_get_page, v8std_get_related, v8std_explain_sn",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_search": {
+   "calls": 18,
+   "ok": 12,
+   "err": 6,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 5,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: query (string) *required*",
+     4
+    ],
+    [
+     "Failed to call tool: data/type must be string Expected parameters: query (string) *required* - Поисковый за",
+     1
+    ],
+    [
+     "Failed to call tool: data must have required property 'type', data must have required property 'limit' Expect",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_rlm_start": {
+   "calls": 12,
+   "ok": 6,
+   "err": 6,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 7,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: query (string) *required* domains - Ключи: до",
+     4
+    ],
+    [
+     "Failed to call tool: data/max_llm_calls must be >= 1, data/max_llm_calls must be null, data/max_llm_calls must",
+     1
+    ],
+    [
+     "Failed to call tool: data must have required property 'query' Expected parameters: query (string) *required",
+     1
+    ]
+   ]
+  },
+  "?/v8std_search": {
+   "calls": 7,
+   "ok": 7,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 5,
+   "top_err": []
+  },
+  "?/bsl-platform-context_info": {
+   "calls": 6,
+   "ok": 4,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 4,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: name (string) *required* ",
+     2
+    ]
+   ]
+  },
+  "?/bsl-platform-context_getMembers": {
+   "calls": 5,
+   "ok": 5,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "?/rlm-tools-bsl_rlm_execute": {
+   "calls": 5,
+   "ok": 4,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 3,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'code' Expected parameters: session_id (string) [defa",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_rlm_projects": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 3,
+   "top_err": []
+  },
+  "?/bsl-ls_bsl_version": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 3,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: (no parameters)",
+     1
+    ]
+   ]
+  },
+  "?/v8std_get_page": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "v8std/v8std_search": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/get_member": {
+   "calls": 2,
+   "ok": 0,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"get_member\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: bsl-platform-context_getMembe",
+     2
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_rlm_index": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "{\"error\": \"Index not found\", \"path\": \"/home/redokov/wt-DEV001/src/cfe/Агрегатор\"} structuredContent: { \"resu",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_search_function": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"rlm-tools-bsl_search_function\" not found. Server \"rlm-tools-bsl\" has: rlm-tools-bsl_rlm_start, rlm-tools",
+     1
+    ]
+   ]
+  },
+  "bsl-ls/bsl-ls_bsl_version": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "v8std/v8std_get_page": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/bsl_platform_context__search": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"bsl_platform_context__search\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: bsl-platfor",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_search_code": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"rlm-tools-bsl_search_code\" not found. Server \"rlm-tools-bsl\" has: rlm-tools-bsl_rlm_start, rlm-tools-bsl",
+     1
+    ]
+   ]
+  },
+  "?/search": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query', data must have required property 'type', data m",
+     1
+    ]
+   ]
+  },
+  "?/search_standards": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"search_standards\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: v8std_get_related",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/search": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query', data must have required property 'type', data m",
+     1
+    ]
+   ]
+  },
+  "context7/?": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "bsl-platform-context/bsl-platform-context_getMember": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "bsl-platform-context/bsl-platform-context_info": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  }
+ },
+ "mcp_by_server": {
+  "?": {
+   "calls": 217,
+   "ok": 162,
+   "err": 55,
+   "repeated": 2,
+   "fallback_bash": 30,
+   "sessions": 47
+  },
+  "bsl_platform_context": {
+   "calls": 135,
+   "ok": 93,
+   "err": 42,
+   "repeated": 0,
+   "fallback_bash": 12,
+   "sessions": 24
+  },
+  "bsl_ls": {
+   "calls": 66,
+   "ok": 23,
+   "err": 43,
+   "repeated": 1,
+   "fallback_bash": 33,
+   "sessions": 21
+  },
+  "rlm_tools_bsl": {
+   "calls": 55,
+   "ok": 46,
+   "err": 9,
+   "repeated": 0,
+   "fallback_bash": 6,
+   "sessions": 10
+  },
+  "bsl-platform-context": {
+   "calls": 26,
+   "ok": 10,
+   "err": 16,
+   "repeated": 0,
+   "fallback_bash": 7,
+   "sessions": 20
+  },
+  "v8std": {
+   "calls": 23,
+   "ok": 13,
+   "err": 10,
+   "repeated": 0,
+   "fallback_bash": 6,
+   "sessions": 12
+  },
+  "bsl-ls": {
+   "calls": 21,
+   "ok": 6,
+   "err": 15,
+   "repeated": 0,
+   "fallback_bash": 10,
+   "sessions": 20
+  },
+  "rlm-tools-bsl": {
+   "calls": 20,
+   "ok": 2,
+   "err": 18,
+   "repeated": 0,
+   "fallback_bash": 4,
+   "sessions": 19
+  },
+  "context7": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1
+  }
+ },
+ "mcp_gateway_unmapped": {
+  "?": 83,
+  "bsl-ls_bsl_analyze": 35,
+  "bsl-platform-context_getMember": 29,
+  "bsl-platform-context_search": 18,
+  "rlm-tools-bsl_rlm_start": 12,
+  "v8std_search": 7,
+  "bsl-platform-context_info": 6,
+  "bsl-platform-context_getMembers": 5,
+  "rlm-tools-bsl_rlm_execute": 5,
+  "rlm-tools-bsl_rlm_projects": 3,
+  "bsl-ls_bsl_version": 3,
+  "v8std_get_page": 3,
+  "get_member": 2,
+  "rlm-tools-bsl_rlm_index": 1,
+  "rlm-tools-bsl_search_function": 1,
+  "bsl_platform_context__search": 1,
+  "rlm-tools-bsl_search_code": 1,
+  "search": 1,
+  "search_standards": 1
+ },
+ "mcp_err_categories": {
+  "args_shape": 127,
+  "lazy_not_connected": 57,
+  "gateway_misuse": 19,
+  "timeout": 3,
+  "other": 2
+ },
+ "mcp_err_by_server": {
+  "bsl-ls": {
+   "lazy_not_connected": 15
+  },
+  "rlm-tools-bsl": {
+   "lazy_not_connected": 18
+  },
+  "rlm_tools_bsl": {
+   "args_shape": 6,
+   "timeout": 3
+  },
+  "bsl_ls": {
+   "args_shape": 38,
+   "gateway_misuse": 5
+  },
+  "v8std": {
+   "lazy_not_connected": 9,
+   "gateway_misuse": 1
+  },
+  "bsl-platform-context": {
+   "lazy_not_connected": 15,
+   "args_shape": 1
+  },
+  "?": {
+   "args_shape": 46,
+   "gateway_misuse": 7,
+   "other": 2
+  },
+  "bsl_platform_context": {
+   "args_shape": 36,
+   "gateway_misuse": 6
+  }
+ },
+ "skills": {
+  "1c-metadata-manage": {
+   "loads": 15,
+   "sessions": 12,
+   "bytes": 10090,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "mcp-1c-tools": {
+   "loads": 13,
+   "sessions": 13,
+   "bytes": 11500,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "caveman": {
+   "loads": 12,
+   "sessions": 12,
+   "bytes": 11678,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "1c-dev-standard": {
+   "loads": 12,
+   "sessions": 10,
+   "bytes": 7578,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "1c-cli-ops": {
+   "loads": 5,
+   "sessions": 4,
+   "bytes": 18341,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "unattended-night-run": {
+   "loads": 3,
+   "sessions": 2,
+   "bytes": 9545,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "vanessa-automation": {
+   "loads": 2,
+   "sessions": 2,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "v8unpack-cf": {
+   "loads": 2,
+   "sessions": 2,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "workflow-authoring": {
+   "loads": 2,
+   "sessions": 2,
+   "bytes": 18939,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "cfe-patch-method": {
+   "loads": 1,
+   "sessions": 1,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "1c-code-review": {
+   "loads": 1,
+   "sessions": 1,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  }
+ },
+ "signals": {
+  "vanessa_run": {
+   "hits": 2848,
+   "sessions": 119,
+   "skill": "vanessa-automation",
+   "missed": 119,
+   "late": 0,
+   "post": 0
+  },
+  "bsl_edited": {
+   "hits": 979,
+   "sessions": 106,
+   "skill": "bsl-ls",
+   "missed": 106,
+   "late": 0,
+   "post": 0
+  },
+  "skd_or_xdto": {
+   "hits": 176,
+   "sessions": 47,
+   "skill": "skd-info",
+   "missed": 47,
+   "late": 0,
+   "post": 0
+  },
+  "designer_aborted_or_not_identified": {
+   "hits": 33,
+   "sessions": 21,
+   "skill": "1c-designer-batch",
+   "missed": 21,
+   "late": 0,
+   "post": 0
+  },
+  "load_without_update": {
+   "hits": 32,
+   "sessions": 9,
+   "skill": "db-load-xml",
+   "missed": 9,
+   "late": 0,
+   "post": 0
+  },
+  "api_method_not_found": {
+   "hits": 32,
+   "sessions": 17,
+   "skill": "bsl-platform-context",
+   "missed": 17,
+   "late": 0,
+   "post": 0
+  },
+  "kill_1cv8": {
+   "hits": 26,
+   "sessions": 5,
+   "skill": "1c-destructive-ops-guard",
+   "missed": 5,
+   "late": 0,
+   "post": 0
+  },
+  "designer_no_disable_dialogs": {
+   "hits": 21,
+   "sessions": 8,
+   "skill": "1c-designer-batch",
+   "missed": 8,
+   "late": 0,
+   "post": 0
+  }
+ },
+ "task_keywords": {
+  "vanessa": {
+   "skill": "vanessa-automation",
+   "sessions": 110,
+   "missed": 110
+  },
+  "bsl_ls": {
+   "skill": "bsl-ls",
+   "sessions": 32,
+   "missed": 32
+  },
+  "check_modules": {
+   "skill": "check-modules",
+   "sessions": 4,
+   "missed": 4
+  },
+  "skd": {
+   "skill": "skd-info",
+   "sessions": 1,
+   "missed": 1
+  },
+  "plantuml": {
+   "skill": "plantuml-render-verify",
+   "sessions": 1,
+   "missed": 1
+  }
+ },
+ "models": {
+  "erpband/zai/glm-5.4": {
+   "sessions": 60,
+   "calls": 4200,
+   "mcp": 182,
+   "mcp_err": 43,
+   "mcp_miss": 43,
+   "skill_loads": 9,
+   "skill_per_sess": 0.15,
+   "in_tokens": 18808956,
+   "out_tokens": 4211103,
+   "cost": 872208840.45
+  },
+  "erpband/deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 57,
+   "calls": 3036,
+   "mcp": 166,
+   "mcp_err": 42,
+   "mcp_miss": 42,
+   "skill_loads": 1,
+   "skill_per_sess": 0.02,
+   "in_tokens": 4338368,
+   "out_tokens": 2477999,
+   "cost": 288291200.25
+  },
+  "erpband/anthropic/claude-opus-5.5": {
+   "sessions": 31,
+   "calls": 375,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 1,
+   "skill_per_sess": 0.03,
+   "in_tokens": 19258908,
+   "out_tokens": 655804,
+   "cost": 137731532.5
+  },
+  "redokov/zai/glm-5.4": {
+   "sessions": 28,
+   "calls": 2021,
+   "mcp": 106,
+   "mcp_err": 24,
+   "mcp_miss": 24,
+   "skill_loads": 6,
+   "skill_per_sess": 0.21,
+   "in_tokens": 10218638,
+   "out_tokens": 1323838,
+   "cost": 468348412.85
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 26,
+   "calls": 2073,
+   "mcp": 124,
+   "mcp_err": 24,
+   "mcp_miss": 23,
+   "skill_loads": 3,
+   "skill_per_sess": 0.12,
+   "in_tokens": 6469417,
+   "out_tokens": 1124815,
+   "cost": 253836899.25
+  },
+  "redokov/anthropic/claude-opus-5.5": {
+   "sessions": 26,
+   "calls": 2638,
+   "mcp": 272,
+   "mcp_err": 30,
+   "mcp_miss": 28,
+   "skill_loads": 35,
+   "skill_per_sess": 1.35,
+   "in_tokens": 86835128,
+   "out_tokens": 1339780,
+   "cost": 663156350.0
+  },
+  "redokov/zai/glm-5.3:NVFP4": {
+   "sessions": 26,
+   "calls": 257,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 552812,
+   "out_tokens": 309130,
+   "cost": 3954949.5
+  },
+  "redokov/zai/glm-5.3-flash:NVFP4": {
+   "sessions": 22,
+   "calls": 31,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 1243900,
+   "out_tokens": 32937,
+   "cost": 469928.2
+  },
+  "redokov/qwen/qwen4-35b-a3b": {
+   "sessions": 18,
+   "calls": 584,
+   "mcp": 84,
+   "mcp_err": 17,
+   "mcp_miss": 16,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 3295313,
+   "out_tokens": 542575,
+   "cost": 7372675.45
+  },
+  "wormsoft/zai/glm-5.3-flash:NVFP4": {
+   "sessions": 16,
+   "calls": 16,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 828767,
+   "out_tokens": 9362,
+   "cost": 275873.78
+  },
+  "redokov/zai/glm-5.3": {
+   "sessions": 12,
+   "calls": 253,
+   "mcp": 20,
+   "mcp_err": 4,
+   "mcp_miss": 4,
+   "skill_loads": 5,
+   "skill_per_sess": 0.42,
+   "in_tokens": 1160872,
+   "out_tokens": 120535,
+   "cost": 9031510.6
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 11,
+   "calls": 765,
+   "mcp": 52,
+   "mcp_err": 13,
+   "mcp_miss": 12,
+   "skill_loads": 2,
+   "skill_per_sess": 0.18,
+   "in_tokens": 2722370,
+   "out_tokens": 482082,
+   "cost": 36142330.4
+  },
+  "wormsoft/anthropic/claude-opus-5.5": {
+   "sessions": 4,
+   "calls": 437,
+   "mcp": 58,
+   "mcp_err": 5,
+   "mcp_miss": 5,
+   "skill_loads": 4,
+   "skill_per_sess": 1.0,
+   "in_tokens": 6724840,
+   "out_tokens": 118454,
+   "cost": 46443940.5
+  },
+  "erpband/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 4,
+   "calls": 49,
+   "mcp": 30,
+   "mcp_err": 1,
+   "mcp_miss": 1,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 138769,
+   "out_tokens": 32216,
+   "cost": 1074501.8
+  },
+  "wormsoft/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 3,
+   "calls": 133,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 812509,
+   "out_tokens": 233029,
+   "cost": 12381395.85
+  },
+  "wormsoft/zai/glm-5.3:NVFP4": {
+   "sessions": 3,
+   "calls": 161,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 500075,
+   "out_tokens": 123986,
+   "cost": 5731773.25
+  },
+  "wormsoft/deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 2,
+   "calls": 636,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 652265,
+   "out_tokens": 226874,
+   "cost": 109038788.9
+  },
+  "erpband/zai/glm-5.3": {
+   "sessions": 1,
+   "calls": 94,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 147541,
+   "out_tokens": 109566,
+   "cost": 4731005.8
+  },
+  "erpband/xiaomi/mimo-v2.6-pro": {
+   "sessions": 1,
+   "calls": 88,
+   "mcp": 12,
+   "mcp_err": 1,
+   "mcp_miss": 1,
+   "skill_loads": 1,
+   "skill_per_sess": 1.0,
+   "in_tokens": 2237655,
+   "out_tokens": 81245,
+   "cost": 2923330.0
+  },
+  "redokov/anthropic/claude-fable-5.1": {
+   "sessions": 1,
+   "calls": 0,
+   "mcp": 22,
+   "mcp_err": 4,
+   "mcp_miss": 4,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 0,
+   "out_tokens": 0,
+   "cost": 0.0
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 1,
+   "calls": 1,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 77552,
+   "out_tokens": 2087,
+   "cost": 164108.35
+  },
+  "wormsoft/zai/glm-5.4": {
+   "sessions": 1,
+   "calls": 153,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 1,
+   "skill_per_sess": 1.0,
+   "in_tokens": 1309311,
+   "out_tokens": 198274,
+   "cost": 29885886.2
+  },
+  "wormsoft/zai/glm-5.3": {
+   "sessions": 0,
+   "calls": 47,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0,
+   "in_tokens": 136787,
+   "out_tokens": 15249,
+   "cost": 1621925.55
+  }
+ },
+ "agents": {
+  "agent:erpband/zai/glm-5.4/general-purpose": 49,
+  "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 48,
+  "agent:erpband/anthropic/claude-opus-5.5/general-purpose": 30,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 21,
+  "agent:redokov/qwen/qwen4-35b-a3b/general-purpose": 13,
+  "agent:redokov/anthropic/claude-opus-5.5/general-purpose": 12,
+  "agent:redokov/zai/glm-5.3/general-purpose": 12,
+  "agent:redokov/zai/glm-5.3:NVFP4/general-purpose": 11,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 9,
+  "agent:deepseek/deepseek-v4.1-flash-1017:fast/general-purpose": 9,
+  "agent:zai/glm-5.4/general-purpose": 8,
+  "agent:default/general-purpose": 7,
+  "agent:default/": 6,
+  "agent:wormsoft/anthropic/claude-opus-5.5/general-purpose": 5,
+  "agent:redokov/zai/glm-5.3-flash:NVFP4/general-purpose": 5,
+  "agent:redokov/zai/glm-5.4/general-purpose": 4,
+  "agent:deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 4,
+  "agent:wormsoft/zai/glm-5.3:NVFP4/general-purpose": 3,
+  "agent:wormsoft/zai/glm-5.3-flash:NVFP4/general-purpose": 3,
+  "agent:redokov/anthropic/claude-opus-5.5/vanessa-author": 2,
+  "agent:wormsoft/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 2,
+  "agent:wormsoft/deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 2,
+  "agent:erpband/zai/glm-5.3/general-purpose": 1,
+  "agent:default/Explore": 1,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017:fast/": 1,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 1
+ },
+ "agent_failed_results": {},
+ "avg_skill_bytes_per_session": 23132,
+ "sessions_loading_skills": 19
+}

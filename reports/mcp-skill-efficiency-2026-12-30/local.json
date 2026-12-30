@@ -1,0 +1,2322 @@
+{
+ "root": "C:/Users/r.edokov/.pi/agent/sessions",
+ "days": 30.0,
+ "files": 744,
+ "sessions": 744,
+ "one_c_sessions": 264,
+ "one_c_zero_skill": 226,
+ "tools": {
+  "bash": 28974,
+  "read": 4741,
+  "mcp__ssh_komus": 4566,
+  "edit": 1670,
+  "write": 1591,
+  "Agent": 705,
+  "mcp": 618,
+  "mcp__local_mcp": 588,
+  "grep": 539,
+  "get_subagent_result": 256,
+  "mcp__rlm_tools_bsl": 227,
+  "mcp__bsl_platform_context": 136,
+  "find": 69,
+  "mcp__bsl_ls": 45,
+  "ls": 36,
+  "chrome_devtools_evaluate": 26,
+  "steer_subagent": 24,
+  "chrome_devtools_navigate": 15,
+  "StructuredOutput": 15,
+  "SubagentWorkflow": 11,
+  "mcp__v8std": 11,
+  "Bash": 8,
+  "chrome_devtools_screenshot": 7,
+  "mcp__context7": 5,
+  "chrome_devtools_list_pages": 3,
+  "ssh": 2,
+  "mcp__chrome_devtools_mcp": 1,
+  "mcp__onec_data": 1,
+  "mcp__playwright": 1,
+  "bash\\Commandcommand": 1,
+  "mcp__args</arg_key><arg_value>{}</arg_value>": 1,
+  "mcp__args_cleared/><tool_call>mcp": 1,
+  "mcp__search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value>": 1,
+  "mcp__args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value>": 1,
+  "mash": 1
+ },
+ "tool_err": {
+  "bash": 1954,
+  "mcp__ssh_komus": 558,
+  "mcp__rlm_tools_bsl": 192,
+  "edit": 185,
+  "mcp": 157,
+  "read": 91,
+  "mcp__local_mcp": 83,
+  "mcp__bsl_platform_context": 44,
+  "Agent": 15,
+  "write": 11,
+  "grep": 10,
+  "mcp__bsl_ls": 9,
+  "Bash": 8,
+  "mcp__v8std": 5,
+  "get_subagent_result": 5,
+  "mcp__context7": 3,
+  "ls": 2,
+  "ssh": 2,
+  "mcp__chrome_devtools_mcp": 1,
+  "mcp__onec_data": 1,
+  "mcp__playwright": 1,
+  "chrome_devtools_evaluate": 1,
+  "bash\\Commandcommand": 1,
+  "mcp__args</arg_key><arg_value>{}</arg_value>": 1,
+  "mcp__args_cleared/><tool_call>mcp": 1,
+  "mcp__search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value>": 1,
+  "mcp__args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value>": 1,
+  "mash": 1
+ },
+ "mcp": {
+  "ssh_komus/?": {
+   "calls": 4566,
+   "ok": 3856,
+   "err": 710,
+   "repeated": 537,
+   "fallback_bash": 103,
+   "sessions": 72,
+   "top_err": [
+    [
+     "(empty result)",
+     150
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: command (string) *required* - Shell command to ",
+     133
+    ],
+    [
+     "Error: MCP error -32603: SSH connection error: Timed out while waiting for handshake",
+     21
+    ]
+   ]
+  },
+  "local_mcp/?": {
+   "calls": 588,
+   "ok": 505,
+   "err": 83,
+   "repeated": 47,
+   "fallback_bash": 44,
+   "sessions": 10,
+   "top_err": [
+    [
+     "Failed to connect to \"local-mcp\": fetch failed",
+     7
+    ],
+    [
+     "Failed to call tool: fetch failed Expected parameters: format (string) - Формат ответа: markdown (по умолча",
+     5
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: format (string) - Формат ответа: markdown (по у",
+     4
+    ]
+   ]
+  },
+  "rlm_tools_bsl/?": {
+   "calls": 227,
+   "ok": 35,
+   "err": 192,
+   "repeated": 175,
+   "fallback_bash": 8,
+   "sessions": 8,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query' Expected parameters: query (string) *required",
+     179
+    ],
+    [
+     "Failed to call tool: data must have required property 'session_id' Expected parameters: session_id (string)",
+     3
+    ],
+    [
+     "{\"error\": \"Project not found: baltika-mkkmp\", \"available_projects\": [{\"name\": \"komus-erpuh3\", \"description\": \"",
+     2
+    ]
+   ]
+  },
+  "bsl_platform_context/?": {
+   "calls": 136,
+   "ok": 90,
+   "err": 46,
+   "repeated": 1,
+   "fallback_bash": 19,
+   "sessions": 20,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type', data must have required property 'limit' Expect",
+     8
+    ],
+    [
+     "Failed to call tool: data/type must be string Expected parameters: query (string) *required* - Поисковый за",
+     6
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: typeName (string) *required* - Имя типа 1С. При",
+     6
+    ]
+   ]
+  },
+  "?/ssh-komus_exec": {
+   "calls": 94,
+   "ok": 72,
+   "err": 22,
+   "repeated": 1,
+   "fallback_bash": 16,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: command (string) *required* - Shell command to ",
+     7
+    ],
+    [
+     "(empty result)",
+     2
+    ],
+    [
+     " dokov 4096 11:31 . dokov 4096 11:45 .. dokov 206 11:29 client.out dokov 23672 11:42 manager.log dokov 240",
+     1
+    ]
+   ]
+  },
+  "?/?": {
+   "calls": 93,
+   "ok": 85,
+   "err": 8,
+   "repeated": 1,
+   "fallback_bash": 5,
+   "sessions": 40,
+   "top_err": [
+    [
+     "Gateway params were nested inside `args`; pass them top-level (for example, mcp({ search: \"...\" }) or mcp({ to",
+     3
+    ],
+    [
+     "Failed to connect to \"local-mcp\": fetch failed — Nothing is listening at http://127.0.0.1:9874/mcp. Start the ",
+     2
+    ],
+    [
+     "Tool \"bsl-platform-context_search\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: v8std_search",
+     1
+    ]
+   ]
+  },
+  "?/exec": {
+   "calls": 64,
+   "ok": 51,
+   "err": 13,
+   "repeated": 3,
+   "fallback_bash": 2,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: command (string) *required* - Shell command to ",
+     7
+    ],
+    [
+     "(empty result)",
+     4
+    ],
+    [
+     "Error: MCP error -32603: Error (code 0): ls: невозможно получить доступ к '/tmp/bs2.sh': Нет такого файла или ",
+     1
+    ]
+   ]
+  },
+  "bsl_ls/?": {
+   "calls": 45,
+   "ok": 36,
+   "err": 9,
+   "repeated": 5,
+   "fallback_bash": 7,
+   "sessions": 11,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: src (string) *required* max_issues (integer) ",
+     5
+    ],
+    [
+     "[bsl-ls] файлов: 1; по важности: {'Warning': 2, 'Hint': 15, 'Error': 1}; фильтр=['error'] Error Module.bsl:1",
+     2
+    ],
+    [
+     "Tool \"nonexistent\" not found. Server \"bsl-ls\" has: bsl-ls_bsl_analyze, bsl-ls_bsl_version",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_search": {
+   "calls": 25,
+   "ok": 16,
+   "err": 9,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 6,
+   "top_err": [
+    [
+     "Failed to call tool: data/type must be string Expected parameters: query (string) *required* - Поисковый за",
+     3
+    ],
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: query (string) *required*",
+     2
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: query (string) *required* - Поисковый запрос. И",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/?": {
+   "calls": 22,
+   "ok": 9,
+   "err": 13,
+   "repeated": 0,
+   "fallback_bash": 9,
+   "sessions": 20,
+   "top_err": [
+    [
+     "bsl-platform-context (5 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"bsl-platform-contex",
+     12
+    ],
+    [
+     "Server \"bsl-platform-context\" is configured but not connected. Use mcp({ connect: \"bsl-platform-context\" }) or",
+     1
+    ]
+   ]
+  },
+  "local-mcp/?": {
+   "calls": 22,
+   "ok": 18,
+   "err": 4,
+   "repeated": 0,
+   "fallback_bash": 3,
+   "sessions": 11,
+   "top_err": [
+    [
+     "local-mcp (54 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"local-mcp\" }) to connect)): ",
+     4
+    ]
+   ]
+  },
+  "ssh-komus/?": {
+   "calls": 21,
+   "ok": 7,
+   "err": 14,
+   "repeated": 0,
+   "fallback_bash": 10,
+   "sessions": 19,
+   "top_err": [
+    [
+     "ssh-komus (2 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"ssh-komus\" }) to connect)): De",
+     14
+    ]
+   ]
+  },
+  "v8std/?": {
+   "calls": 17,
+   "ok": 7,
+   "err": 10,
+   "repeated": 0,
+   "fallback_bash": 5,
+   "sessions": 8,
+   "top_err": [
+    [
+     "v8std (5 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"v8std\" }) to connect)): - v8std_s",
+     4
+    ],
+    [
+     "Tool \"search\" not found. Server \"v8std\" has: v8std_search, v8std_get_page, v8std_get_related, v8std_explain_sn",
+     2
+    ],
+    [
+     "v8std (5 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"v8std\" }) to connect)): Descriptio",
+     1
+    ]
+   ]
+  },
+  "rlm-tools-bsl/?": {
+   "calls": 17,
+   "ok": 14,
+   "err": 3,
+   "repeated": 1,
+   "fallback_bash": 3,
+   "sessions": 5,
+   "top_err": [
+    [
+     "rlm-tools-bsl (6 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"rlm-tools-bsl\" }) to conne",
+     3
+    ]
+   ]
+  },
+  "local-mcp/get_vanessa_automation_state": {
+   "calls": 16,
+   "ok": 16,
+   "err": 0,
+   "repeated": 5,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "local-mcp/run_scenario": {
+   "calls": 16,
+   "ok": 12,
+   "err": 4,
+   "repeated": 2,
+   "fallback_bash": 4,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Failed to call tool: fetch failed Expected parameters: filePath (string) - Путь к .feature файлу. Каталог н",
+     2
+    ],
+    [
+     "Error: INVALID_PARAMS: Файл не найден: /home/redokov/komus-code/tests/bdd/Z1196_DEV020_S2_06_нет-класса-нет-пе",
+     1
+    ],
+    [
+     "Failed to connect to \"local-mcp\": fetch failed",
+     1
+    ]
+   ]
+  },
+  "?/get_vanessa_automation_state": {
+   "calls": 13,
+   "ok": 11,
+   "err": 2,
+   "repeated": 1,
+   "fallback_bash": 0,
+   "sessions": 4,
+   "top_err": [
+    [
+     "Failed to call tool: data must NOT have additional properties Expected parameters: format (string) - Формат",
+     1
+    ],
+    [
+     "Failed to call tool: Request timed out Expected parameters: format (string) - Формат ответа: markdown (по у",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_getMember": {
+   "calls": 12,
+   "ok": 10,
+   "err": 2,
+   "repeated": 1,
+   "fallback_bash": 0,
+   "sessions": 4,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: typeName (string) *required* - Имя типа 1С. При",
+     2
+    ]
+   ]
+  },
+  "?/local-mcp_manage_form_elements": {
+   "calls": 11,
+   "ok": 6,
+   "err": 5,
+   "repeated": 0,
+   "fallback_bash": 3,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: Ошибка: Не получилось однозначно найти кнопку по заголовку 'Создать': среди видимых и до",
+     1
+    ],
+    [
+     "Error: ACTION_FAILED: ## Для перехода к строке были указаны колонки которых нет в таблице: -Наименование ##",
+     1
+    ],
+    [
+     "Error: ACTION_FAILED: Ошибка перехода к строке таблицы: Не удалось перейти к нужной строке в таблице <ВидыДого",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_info": {
+   "calls": 9,
+   "ok": 5,
+   "err": 4,
+   "repeated": 1,
+   "fallback_bash": 3,
+   "sessions": 4,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: name (string) *required* - Точное имя элемента ",
+     2
+    ],
+    [
+     "Failed to call tool: data must have required property 'name', data must have required property 'type', data mu",
+     1
+    ],
+    [
+     "Failed to call tool: data must have required property 'name', data must NOT have additional properties Expect",
+     1
+    ]
+   ]
+  },
+  "bsl-ls/?": {
+   "calls": 9,
+   "ok": 4,
+   "err": 5,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 9,
+   "top_err": [
+    [
+     "bsl-ls (2 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"bsl-ls\" }) to connect)): Descript",
+     5
+    ]
+   ]
+  },
+  "bsl-platform-context/bsl-platform-context_getMember": {
+   "calls": 7,
+   "ok": 6,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 3,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: typeName (string) *required* - Имя типа 1С. При",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_getMembers": {
+   "calls": 7,
+   "ok": 4,
+   "err": 3,
+   "repeated": 1,
+   "fallback_bash": 1,
+   "sessions": 3,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: typeName (string) *required* - Имя типа 1С для ",
+     2
+    ],
+    [
+     "Failed to call tool: data must NOT have additional properties Expected parameters: typeName (string) *requi",
+     1
+    ]
+   ]
+  },
+  "?/v8std_search": {
+   "calls": 6,
+   "ok": 5,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 4,
+   "top_err": [
+    [
+     "Error: Error executing tool v8std_search: invalid search mode",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_vanessa_automation_state": {
+   "calls": 6,
+   "ok": 4,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Failed to connect to \"local-mcp\": fetch failed",
+     1
+    ],
+    [
+     "Failed to call tool: fetch failed Expected parameters: format (string) - Формат ответа: markdown (по умолча",
+     1
+    ]
+   ]
+  },
+  "context7/?": {
+   "calls": 5,
+   "ok": 2,
+   "err": 3,
+   "repeated": 0,
+   "fallback_bash": 3,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Tool \"get-docs\" not found. Server \"context7\" has: context7_resolve-library-id, context7_query-docs, context7_r",
+     2
+    ],
+    [
+     "Failed to call tool: data must have required property 'query' Expected parameters: query (string) *required",
+     1
+    ]
+   ]
+  },
+  "?/get_table_data": {
+   "calls": 5,
+   "ok": 3,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data/object_type must be number Expected parameters: attribute_name (string) - Имя рек",
+     1
+    ],
+    [
+     "Failed to call tool: Internal error: Открыт модальный диалог, поэтому нет возможности открыть навигационную сс",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/bsl-platform-context_search": {
+   "calls": 4,
+   "ok": 3,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: query (string) *required*",
+     1
+    ]
+   ]
+  },
+  "?/get_event_log_test_client": {
+   "calls": 4,
+   "ok": 0,
+   "err": 4,
+   "repeated": 0,
+   "fallback_bash": 4,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: Не удалось открыть обработку VAExtension_ЖурналРегистрации в базе клиента тестирования. ",
+     3
+    ],
+    [
+     "Failed to call tool: data/columns must be string Expected parameters: application (string) - Имя приложения",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_object_attributes": {
+   "calls": 4,
+   "ok": 2,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: INVALID_PARAMS: format='json' не поддерживается для data_mode='single_attribute'. Используйте Markdown,",
+     1
+    ],
+    [
+     "Failed to call tool: Internal error: Открыт модальный диалог, поэтому нет возможности открыть навигационную сс",
+     1
+    ]
+   ]
+  },
+  "local-mcp/get_test_results": {
+   "calls": 4,
+   "ok": 3,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Failed to call tool: data/scenarioId must be string Expected parameters: format (string) - Формат ответа: m",
+     1
+    ]
+   ]
+  },
+  "?/get_environment_data": {
+   "calls": 4,
+   "ok": 4,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/get_va_settings": {
+   "calls": 4,
+   "ok": 2,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 1,
+   "top_err": [
+    [
+     "# Ошибка чтения настроек - ok: false - revision: ## Ошибки - `KEY_NOT_FOUND` : Не указан key/path настройки",
+     2
+    ]
+   ]
+  },
+  "?/manage_va_settings": {
+   "calls": 4,
+   "ok": 3,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 2,
+   "top_err": [
+    [
+     "# Ошибка чтения настроек - ok: false - revision: ## Ошибки - `KEY_NOT_FOUND` : Не указан key/path настройки",
+     1
+    ]
+   ]
+  },
+  "ssh-komus/exec": {
+   "calls": 3,
+   "ok": 0,
+   "err": 3,
+   "repeated": 0,
+   "fallback_bash": 3,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: MCP error -32603: SSH connection error: Timed out while waiting for handshake",
+     2
+    ],
+    [
+     "Failed to call tool: data must have required property 'command', data must NOT have additional properties Exp",
+     1
+    ]
+   ]
+  },
+  "?/bsl-ls_bsl_analyze": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "?/run_scenario": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "?/get_test_results": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": [
+    [
+     "Failed to call tool: data/scenarioId must be string Expected parameters: format (string) - Формат ответа: m",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_table_data": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: INVALID_PARAMS: Недопустимое значение параметра name_match_type: \"contains\". Допустимые значения: \"exac",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_form_element_data": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/select_step": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 1,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: В строке №64 нет шага, который можно выполнить. В этой строке обнаружен тип строки: Акт",
+     1
+    ]
+   ]
+  },
+  "local-mcp/window_management": {
+   "calls": 3,
+   "ok": 1,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: Окно с заголовком <Заявка на оплату (создание)> не найдено. Заголовок активного окна: Вы",
+     1
+    ],
+    [
+     "Error: ACTION_FAILED: Не получилось активизировать указанное окно. Заголовок активного окна: Выбор статьи ДДС ",
+     1
+    ]
+   ]
+  },
+  "local-mcp/get_table_data": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data/object_type must be number Expected parameters: attribute_name (string) - Имя рек",
+     1
+    ]
+   ]
+  },
+  "bsl-ls/bsl-ls_bsl_analyze": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/manage_test_client_profiles": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/manage_test_client": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: action (string) *required* - Действие над клиен",
+     1
+    ]
+   ]
+  },
+  "local-mcp/get_environment_data": {
+   "calls": 3,
+   "ok": 3,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "?/local-mcp_manage_test_client_profiles": {
+   "calls": 3,
+   "ok": 1,
+   "err": 2,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to connect to \"local-mcp\": fetch failed",
+     1
+    ],
+    [
+     "Error: INVALID_PARAMS: Неизвестное действие: list. Допустимые: 'get_list', 'get', 'add', 'edit', 'delete'.",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_va_settings": {
+   "calls": 3,
+   "ok": 2,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to connect to \"local-mcp\": fetch failed",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_rlm_start": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/chrome_devtools_list_pages": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 1,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: Could not connect to Chrome. Check if Chrome is running. Cause: Failed to fetch browser webSocket URL f",
+     1
+    ]
+   ]
+  },
+  "context7/resolve-library-id": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query' Expected parameters: query (string) *required",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/bsl-platform-context_info": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: name (string) *required* ",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/info": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: name (string) *required* ",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/search": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'type' Expected parameters: query (string) *required*",
+     1
+    ]
+   ]
+  },
+  "?/check_syntax": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 2,
+   "top_err": []
+  },
+  "?/stop_scenario": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/get_window_list_testclient": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/window_management": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: INVALID_PARAMS: Неизвестное действие: list. Допустимые: 'activate', 'close', 'open_navigation'. Активно",
+     1
+    ]
+   ]
+  },
+  "?/bsl-platform-context_getConstructors": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local-mcp_find_form_elements": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/get_form_element_data": {
+   "calls": 2,
+   "ok": 1,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: {ВнешняяОбработка.VanessaAutomationsingle.Форма.КлиентТестирования.Форма(632)}: Элемента",
+     1
+    ]
+   ]
+  },
+  "local-mcp/get_va_settings": {
+   "calls": 2,
+   "ok": 2,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "rlm-tools-bsl/rlm_start": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/rlm_start": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query' Expected parameters: query (string) *required",
+     1
+    ]
+   ]
+  },
+  "?/rlm-tools-bsl_rlm_help": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/chrome_devtools_screenshot": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/rlm-tools-bsl_rlm_projects": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "chrome_devtools_mcp/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: Could not connect to Chrome. Check if Chrome is running. Cause: Failed to fetch browser webSocket URL f",
+     1
+    ]
+   ]
+  },
+  "?/v8std_get_page": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "context7/query-docs": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "onec_data/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"nonexistent\" not found. Server \"onec-data\" has: onec-data_data_health, onec-data_data_metadata, onec-dat",
+     1
+    ]
+   ]
+  },
+  "playwright/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"nonexistent\" not found. Server \"playwright\" has: playwright_browser_close, playwright_browser_resize, pl",
+     1
+    ]
+   ]
+  },
+  "bsl-platform-context/getMember": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/get_event_log_manager": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local_mcp": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"local_mcp\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: chrome-devtools-mcp_click, chr",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_get_window_list_testclient": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local-mcp_window_management": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local-mcp_get_form_analysis": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local-mcp_get_data_from_knowledge_base": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/select_scenario": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/open_feature_file": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/get_window_list_testclient": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/get_form_analysis": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "local-mcp/get_extension_list": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/bsl_platform_context": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"bsl_platform_context\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: bsl-platform-contex",
+     1
+    ]
+   ]
+  },
+  "?/search": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: data must have required property 'query', data must have required property 'type', data m",
+     1
+    ]
+   ]
+  },
+  "?/mcp": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool \"mcp\" not found. Use mcp({ search: \"...\" }) to search. Did you mean: chrome-devtools-mcp_click, chrome-de",
+     1
+    ]
+   ]
+  },
+  "?/onec-data_data_health": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: Error executing tool data_health: учётка 'default' не найдена; известные: (пусто) (ONEC_DATA_USERS / ON",
+     1
+    ]
+   ]
+  },
+  "onec-data/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "onec-data (10 tools (lazy: tools from cache, not connected yet — mcp({ connect: \"onec-data\" }) to connect)): D",
+     1
+    ]
+   ]
+  },
+  "?/restart_vanessa": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Error: ACTION_FAILED: Не удалось определить путь к запущенной EPF. Перезапуск возможен только для Vanessa Auto",
+     1
+    ]
+   ]
+  },
+  "args</arg_key><arg_value>{}</arg_value>/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool mcp__args</arg_key><arg_value>{}</arg_value> not found",
+     1
+    ]
+   ]
+  },
+  "args_cleared/><tool_call>mcp/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool mcp__args_cleared/><tool_call>mcp not found",
+     1
+    ]
+   ]
+  },
+  "?/get_data_from_knowledge_base": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value>/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool mcp__search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value> not found",
+     1
+    ]
+   ]
+  },
+  "args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value>/?": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Tool mcp__args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value> not found",
+     1
+    ]
+   ]
+  },
+  "?/local-mcp_manage_test_client": {
+   "calls": 1,
+   "ok": 1,
+   "err": 0,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1,
+   "top_err": []
+  },
+  "?/local-mcp_check_syntax": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: fetch failed Expected parameters: details (boolean) - true — добавить в успешный ответ",
+     1
+    ]
+   ]
+  },
+  "?/context7_query-docs": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1,
+   "top_err": [
+    [
+     "Failed to call tool: Request timed out Expected parameters: libraryId (string) *required* - Exact Context7-",
+     1
+    ]
+   ]
+  }
+ },
+ "mcp_by_server": {
+  "ssh_komus": {
+   "calls": 4566,
+   "ok": 3856,
+   "err": 710,
+   "repeated": 537,
+   "fallback_bash": 103,
+   "sessions": 72
+  },
+  "local_mcp": {
+   "calls": 588,
+   "ok": 505,
+   "err": 83,
+   "repeated": 47,
+   "fallback_bash": 44,
+   "sessions": 10
+  },
+  "?": {
+   "calls": 428,
+   "ok": 329,
+   "err": 99,
+   "repeated": 10,
+   "fallback_bash": 56,
+   "sessions": 51
+  },
+  "rlm_tools_bsl": {
+   "calls": 227,
+   "ok": 35,
+   "err": 192,
+   "repeated": 175,
+   "fallback_bash": 8,
+   "sessions": 8
+  },
+  "bsl_platform_context": {
+   "calls": 136,
+   "ok": 90,
+   "err": 46,
+   "repeated": 1,
+   "fallback_bash": 19,
+   "sessions": 20
+  },
+  "local-mcp": {
+   "calls": 79,
+   "ok": 65,
+   "err": 14,
+   "repeated": 8,
+   "fallback_bash": 8,
+   "sessions": 11
+  },
+  "bsl_ls": {
+   "calls": 45,
+   "ok": 36,
+   "err": 9,
+   "repeated": 5,
+   "fallback_bash": 7,
+   "sessions": 11
+  },
+  "bsl-platform-context": {
+   "calls": 40,
+   "ok": 22,
+   "err": 18,
+   "repeated": 0,
+   "fallback_bash": 9,
+   "sessions": 21
+  },
+  "ssh-komus": {
+   "calls": 24,
+   "ok": 7,
+   "err": 17,
+   "repeated": 0,
+   "fallback_bash": 13,
+   "sessions": 20
+  },
+  "rlm-tools-bsl": {
+   "calls": 18,
+   "ok": 15,
+   "err": 3,
+   "repeated": 1,
+   "fallback_bash": 3,
+   "sessions": 5
+  },
+  "v8std": {
+   "calls": 17,
+   "ok": 7,
+   "err": 10,
+   "repeated": 0,
+   "fallback_bash": 5,
+   "sessions": 8
+  },
+  "bsl-ls": {
+   "calls": 12,
+   "ok": 7,
+   "err": 5,
+   "repeated": 0,
+   "fallback_bash": 2,
+   "sessions": 9
+  },
+  "context7": {
+   "calls": 8,
+   "ok": 4,
+   "err": 4,
+   "repeated": 0,
+   "fallback_bash": 4,
+   "sessions": 3
+  },
+  "chrome_devtools_mcp": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1
+  },
+  "onec_data": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1
+  },
+  "playwright": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1
+  },
+  "onec-data": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 1,
+   "sessions": 1
+  },
+  "args</arg_key><arg_value>{}</arg_value>": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1
+  },
+  "args_cleared/><tool_call>mcp": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1
+  },
+  "search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value>": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1
+  },
+  "args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value>": {
+   "calls": 1,
+   "ok": 0,
+   "err": 1,
+   "repeated": 0,
+   "fallback_bash": 0,
+   "sessions": 1
+  }
+ },
+ "mcp_gateway_unmapped": {
+  "ssh-komus_exec": 94,
+  "?": 93,
+  "exec": 64,
+  "bsl-platform-context_search": 25,
+  "get_vanessa_automation_state": 13,
+  "bsl-platform-context_getMember": 12,
+  "local-mcp_manage_form_elements": 11,
+  "bsl-platform-context_info": 9,
+  "bsl-platform-context_getMembers": 7,
+  "v8std_search": 6,
+  "local-mcp_get_vanessa_automation_state": 6,
+  "get_table_data": 5,
+  "get_event_log_test_client": 4,
+  "local-mcp_get_object_attributes": 4,
+  "get_environment_data": 4,
+  "get_va_settings": 4,
+  "manage_va_settings": 4,
+  "bsl-ls_bsl_analyze": 3,
+  "run_scenario": 3,
+  "get_test_results": 3,
+  "local-mcp_get_table_data": 3,
+  "local-mcp_get_form_element_data": 3,
+  "manage_test_client_profiles": 3,
+  "manage_test_client": 3,
+  "local-mcp_manage_test_client_profiles": 3,
+  "local-mcp_get_va_settings": 3,
+  "rlm-tools-bsl_rlm_start": 2,
+  "chrome_devtools_list_pages": 2,
+  "check_syntax": 2,
+  "stop_scenario": 2,
+  "get_window_list_testclient": 2,
+  "window_management": 2,
+  "bsl-platform-context_getConstructors": 2,
+  "local-mcp_find_form_elements": 2,
+  "rlm_start": 1,
+  "rlm-tools-bsl_rlm_help": 1,
+  "chrome_devtools_screenshot": 1,
+  "rlm-tools-bsl_rlm_projects": 1,
+  "v8std_get_page": 1,
+  "get_event_log_manager": 1,
+  "local_mcp": 1,
+  "local-mcp_get_window_list_testclient": 1,
+  "local-mcp_window_management": 1,
+  "local-mcp_get_form_analysis": 1,
+  "local-mcp_get_data_from_knowledge_base": 1,
+  "bsl_platform_context": 1,
+  "search": 1,
+  "mcp": 1,
+  "onec-data_data_health": 1,
+  "restart_vanessa": 1,
+  "get_data_from_knowledge_base": 1,
+  "local-mcp_manage_test_client": 1,
+  "local-mcp_check_syntax": 1,
+  "context7_query-docs": 1
+ },
+ "mcp_err_categories": {
+  "args_shape": 447,
+  "tool_runtime": 274,
+  "other": 178,
+  "empty_result": 160,
+  "gateway_misuse": 52,
+  "lazy_not_connected": 44,
+  "timeout": 23,
+  "connection": 20,
+  "remote_cmd_nonzero": 18,
+  "generic_error_prefix": 2
+ },
+ "mcp_err_by_server": {
+  "bsl_platform_context": {
+   "args_shape": 35,
+   "gateway_misuse": 5,
+   "other": 4,
+   "empty_result": 2
+  },
+  "v8std": {
+   "lazy_not_connected": 5,
+   "gateway_misuse": 3,
+   "args_shape": 1,
+   "tool_runtime": 1
+  },
+  "context7": {
+   "args_shape": 2,
+   "gateway_misuse": 2
+  },
+  "bsl-platform-context": {
+   "lazy_not_connected": 12,
+   "args_shape": 5,
+   "connection": 1
+  },
+  "rlm-tools-bsl": {
+   "lazy_not_connected": 3
+  },
+  "rlm_tools_bsl": {
+   "args_shape": 185,
+   "other": 5,
+   "gateway_misuse": 2
+  },
+  "?": {
+   "args_shape": 45,
+   "tool_runtime": 21,
+   "other": 12,
+   "gateway_misuse": 8,
+   "connection": 7,
+   "empty_result": 6
+  },
+  "ssh_komus": {
+   "tool_runtime": 208,
+   "empty_result": 152,
+   "other": 147,
+   "args_shape": 134,
+   "gateway_misuse": 26,
+   "timeout": 21,
+   "remote_cmd_nonzero": 18,
+   "connection": 2,
+   "generic_error_prefix": 2
+  },
+  "chrome_devtools_mcp": {
+   "connection": 1
+  },
+  "ssh-komus": {
+   "lazy_not_connected": 14,
+   "timeout": 2,
+   "args_shape": 1
+  },
+  "bsl-ls": {
+   "lazy_not_connected": 5
+  },
+  "bsl_ls": {
+   "args_shape": 6,
+   "other": 2,
+   "gateway_misuse": 1
+  },
+  "onec_data": {
+   "gateway_misuse": 1
+  },
+  "playwright": {
+   "gateway_misuse": 1
+  },
+  "local_mcp": {
+   "tool_runtime": 39,
+   "args_shape": 29,
+   "connection": 8,
+   "other": 4,
+   "gateway_misuse": 3
+  },
+  "local-mcp": {
+   "tool_runtime": 5,
+   "lazy_not_connected": 4,
+   "args_shape": 4,
+   "connection": 1
+  },
+  "onec-data": {
+   "lazy_not_connected": 1
+  },
+  "args</arg_key><arg_value>{}</arg_value>": {
+   "other": 1
+  },
+  "args_cleared/><tool_call>mcp": {
+   "other": 1
+  },
+  "search_mode><arg_key>searchMode</arg_key><arg_value>lexical</arg_value>": {
+   "other": 1
+  },
+  "args.fake/>{'tool':'get_vanessa_automation_state','args':{}}</arg_value>": {
+   "other": 1
+  }
+ },
+ "skills": {
+  "1c-dev-standard": {
+   "loads": 24,
+   "sessions": 19,
+   "bytes": 7578,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "caveman": {
+   "loads": 16,
+   "sessions": 13,
+   "bytes": 11817,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "vanessa-mcp": {
+   "loads": 14,
+   "sessions": 7,
+   "bytes": 26868,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "orchestrator-subagents-erpband": {
+   "loads": 13,
+   "sessions": 10,
+   "bytes": 16852,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "powershell-windows": {
+   "loads": 12,
+   "sessions": 8,
+   "bytes": 3412,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "mcp-1c-tools": {
+   "loads": 9,
+   "sessions": 6,
+   "bytes": 11587,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "tz-skeptic": {
+   "loads": 8,
+   "sessions": 6,
+   "bytes": 5423,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "1c-cli-ops": {
+   "loads": 7,
+   "sessions": 4,
+   "bytes": 18341,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "1c-metadata-manage": {
+   "loads": 7,
+   "sessions": 6,
+   "bytes": 10177,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "unattended-night-run": {
+   "loads": 7,
+   "sessions": 7,
+   "bytes": 6424,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "tz-writing": {
+   "loads": 7,
+   "sessions": 2,
+   "bytes": 21291,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "sdd-spec": {
+   "loads": 3,
+   "sessions": 2,
+   "bytes": 5108,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "v8unpack-cf": {
+   "loads": 3,
+   "sessions": 3,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "plantuml-render-verify": {
+   "loads": 2,
+   "sessions": 2,
+   "bytes": 6579,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "llm-wiki": {
+   "loads": 2,
+   "sessions": 1,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "handoff": {
+   "loads": 1,
+   "sessions": 1,
+   "bytes": 5585,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  },
+  "workflow-authoring": {
+   "loads": 1,
+   "sessions": 1,
+   "bytes": 0,
+   "missed_sessions": 0,
+   "late_sessions": 0,
+   "post_sessions": 0
+  }
+ },
+ "signals": {
+  "vanessa_run": {
+   "hits": 3000,
+   "sessions": 118,
+   "skill": "vanessa-automation",
+   "missed": 118,
+   "late": 0,
+   "post": 0
+  },
+  "bsl_edited": {
+   "hits": 300,
+   "sessions": 41,
+   "skill": "bsl-ls",
+   "missed": 41,
+   "late": 0,
+   "post": 0
+  },
+  "skd_or_xdto": {
+   "hits": 98,
+   "sessions": 24,
+   "skill": "skd-info",
+   "missed": 24,
+   "late": 0,
+   "post": 0
+  },
+  "kill_1cv8": {
+   "hits": 81,
+   "sessions": 12,
+   "skill": "1c-destructive-ops-guard",
+   "missed": 12,
+   "late": 0,
+   "post": 0
+  },
+  "designer_aborted_or_not_identified": {
+   "hits": 53,
+   "sessions": 32,
+   "skill": "1c-designer-batch",
+   "missed": 32,
+   "late": 0,
+   "post": 0
+  },
+  "designer_no_disable_dialogs": {
+   "hits": 48,
+   "sessions": 14,
+   "skill": "1c-designer-batch",
+   "missed": 14,
+   "late": 0,
+   "post": 0
+  },
+  "load_without_update": {
+   "hits": 45,
+   "sessions": 10,
+   "skill": "db-load-xml",
+   "missed": 10,
+   "late": 0,
+   "post": 0
+  },
+  "api_method_not_found": {
+   "hits": 31,
+   "sessions": 23,
+   "skill": "bsl-platform-context",
+   "missed": 23,
+   "late": 0,
+   "post": 0
+  },
+  "unicode_encode_error": {
+   "hits": 28,
+   "sessions": 26,
+   "skill": "1c-cyrillic-safe-ops",
+   "missed": 26,
+   "late": 0,
+   "post": 0
+  }
+ },
+ "task_keywords": {
+  "vanessa": {
+   "skill": "vanessa-automation",
+   "sessions": 131,
+   "missed": 131
+  },
+  "plantuml": {
+   "skill": "plantuml-render-verify",
+   "sessions": 15,
+   "missed": 14
+  },
+  "bsl_ls": {
+   "skill": "bsl-ls",
+   "sessions": 11,
+   "missed": 11
+  },
+  "check_modules": {
+   "skill": "check-modules",
+   "sessions": 9,
+   "missed": 9
+  },
+  "sonar": {
+   "skill": "1c-code-review",
+   "sessions": 6,
+   "missed": 6
+  },
+  "xdto": {
+   "skill": "xdto-info",
+   "sessions": 5,
+   "missed": 5
+  },
+  "skd": {
+   "skill": "skd-info",
+   "sessions": 1,
+   "missed": 1
+  }
+ },
+ "models": {
+  "redokov/zai/glm-5.4": {
+   "sessions": 137,
+   "calls": 10772,
+   "mcp": 2520,
+   "mcp_err": 179,
+   "mcp_miss": 58,
+   "skill_loads": 36,
+   "skill_per_sess": 0.26,
+   "in_tokens": 71097697,
+   "out_tokens": 9509677,
+   "cost": 1797727361.15
+  },
+  "erpband/zai/glm-5.4": {
+   "sessions": 86,
+   "calls": 6544,
+   "mcp": 936,
+   "mcp_err": 90,
+   "mcp_miss": 47,
+   "skill_loads": 14,
+   "skill_per_sess": 0.16,
+   "in_tokens": 35083778,
+   "out_tokens": 3583243,
+   "cost": 1314879669.35
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 83,
+   "calls": 4442,
+   "mcp": 5714,
+   "mcp_err": 513,
+   "mcp_miss": 150,
+   "skill_loads": 4,
+   "skill_per_sess": 0.05,
+   "in_tokens": 14455672,
+   "out_tokens": 3027098,
+   "cost": 204965488.19
+  },
+  "wormsoft/zai/glm-5.4": {
+   "sessions": 82,
+   "calls": 3896,
+   "mcp": 400,
+   "mcp_err": 55,
+   "mcp_miss": 28,
+   "skill_loads": 4,
+   "skill_per_sess": 0.05,
+   "in_tokens": 15651270,
+   "out_tokens": 4457156,
+   "cost": 546868610.5
+  },
+  "redokov/anthropic/claude-opus-5.5": {
+   "sessions": 72,
+   "calls": 2624,
+   "mcp": 516,
+   "mcp_err": 195,
+   "mcp_miss": 187,
+   "skill_loads": 27,
+   "skill_per_sess": 0.38,
+   "in_tokens": 60352027,
+   "out_tokens": 3226085,
+   "cost": 259508194.5
+  },
+  "wormsoft/anthropic/claude-opus-5.5": {
+   "sessions": 67,
+   "calls": 2901,
+   "mcp": 520,
+   "mcp_err": 43,
+   "mcp_miss": 17,
+   "skill_loads": 11,
+   "skill_per_sess": 0.16,
+   "in_tokens": 39515138,
+   "out_tokens": 2522951,
+   "cost": 402425772.75
+  },
+  "erpband/deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 49,
+   "calls": 1305,
+   "mcp": 246,
+   "mcp_err": 12,
+   "mcp_miss": 2,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 6343156,
+   "out_tokens": 1102208,
+   "cost": 53325841.55
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 45,
+   "calls": 1990,
+   "mcp": 191,
+   "mcp_err": 41,
+   "mcp_miss": 16,
+   "skill_loads": 4,
+   "skill_per_sess": 0.09,
+   "in_tokens": 23448921,
+   "out_tokens": 1450150,
+   "cost": 127057548.41
+  },
+  "erpband/deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 45,
+   "calls": 2184,
+   "mcp": 314,
+   "mcp_err": 47,
+   "mcp_miss": 23,
+   "skill_loads": 13,
+   "skill_per_sess": 0.29,
+   "in_tokens": 4484709,
+   "out_tokens": 1218479,
+   "cost": 105657668.66
+  },
+  "redokov/deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 18,
+   "calls": 392,
+   "mcp": 128,
+   "mcp_err": 1,
+   "mcp_miss": 1,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 6733715,
+   "out_tokens": 365884,
+   "cost": 17973387.95
+  },
+  "wormsoft/deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 15,
+   "calls": 5617,
+   "mcp": 1,
+   "mcp_err": 1,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 2093211,
+   "out_tokens": 814074,
+   "cost": 856358764.4
+  },
+  "erpband/anthropic/claude-opus-5.5": {
+   "sessions": 10,
+   "calls": 598,
+   "mcp": 86,
+   "mcp_err": 3,
+   "mcp_miss": 1,
+   "skill_loads": 19,
+   "skill_per_sess": 1.9,
+   "in_tokens": 12440972,
+   "out_tokens": 264485,
+   "cost": 36484873.0
+  },
+  "redokov/xiaomi/mimo-v2.6-pro": {
+   "sessions": 9,
+   "calls": 340,
+   "mcp": 258,
+   "mcp_err": 24,
+   "mcp_miss": 5,
+   "skill_loads": 4,
+   "skill_per_sess": 0.44,
+   "in_tokens": 4506052,
+   "out_tokens": 323289,
+   "cost": 6692483.2
+  },
+  "erpband/xiaomi/mimo-v2.6-pro": {
+   "sessions": 8,
+   "calls": 425,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 6996507,
+   "out_tokens": 561662,
+   "cost": 9391772.2
+  },
+  "wormsoft/zai/glm-5.3:NVFP4": {
+   "sessions": 6,
+   "calls": 522,
+   "mcp": 132,
+   "mcp_err": 14,
+   "mcp_miss": 8,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 1227625,
+   "out_tokens": 275859,
+   "cost": 8605283.75
+  },
+  "erpband/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 4,
+   "calls": 39,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 274376,
+   "out_tokens": 25562,
+   "cost": 733279.56
+  },
+  "redokov/zai/glm-5.3-flash:NVFP4": {
+   "sessions": 4,
+   "calls": 229,
+   "mcp": 426,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 200683,
+   "out_tokens": 29124,
+   "cost": 975001.38
+  },
+  "redokov/qwen/qwen4-35b-a3b": {
+   "sessions": 2,
+   "calls": 26,
+   "mcp": 4,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 111214,
+   "out_tokens": 27118,
+   "cost": 118021.82
+  },
+  "redokov/zai/glm-5.3": {
+   "sessions": 1,
+   "calls": 7,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 69045,
+   "out_tokens": 10872,
+   "cost": 162067.6
+  },
+  "deepseek/deepseek-flash": {
+   "sessions": 1,
+   "calls": 14,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0.0,
+   "in_tokens": 185256,
+   "out_tokens": 15759,
+   "cost": 0.09
+  },
+  "wormsoft/deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 0,
+   "calls": 30,
+   "mcp": 0,
+   "mcp_err": 0,
+   "mcp_miss": 0,
+   "skill_loads": 0,
+   "skill_per_sess": 0,
+   "in_tokens": 73211,
+   "out_tokens": 10017,
+   "cost": 267076.64
+  }
+ },
+ "agents": {
+  "agent:redokov/zai/glm-5.4/general-purpose": 104,
+  "agent:wormsoft/zai/glm-5.4/general-purpose": 82,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 76,
+  "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 49,
+  "agent:wormsoft/anthropic/claude-opus-5.5/general-purpose": 48,
+  "agent:erpband/zai/glm-5.4/general-purpose": 40,
+  "agent:default/general-purpose": 34,
+  "agent:redokov/anthropic/claude-opus-5.5/general-purpose": 33,
+  "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 33,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 31,
+  "agent:wormsoft/anthropic//general-purpose": 25,
+  "agent:redokov/anthropic//general-purpose": 24,
+  "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 18,
+  "agent:redokov/anthropic/claude-opus-5-5/general-purpose": 17,
+  "agent:redokov/deepseek/deepseek-v4.1-flash-1017/general-purpose": 15,
+  "agent:zai/glm-5.4/general-purpose": 12,
+  "agent:default/": 12,
+  "agent:deepseek/deepseek-v4.1-flash-1017:fast/general-purpose": 11,
+  "agent:erpband/anthropic/claude-opus-5.5/general-purpose": 8,
+  "agent:erpband/xiaomi/mimo-2.6-pro/general-purpose": 8,
+  "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 4,
+  "agent:redokov/anthropic/claude-opus-5.5/": 4,
+  "agent:redokov/xiaomi/mimo-v2.6-pro/general-purpose": 4,
+  "agent:deepseek/deepseek-v4.1-flash-1017/general-purpose": 4,
+  "agent:redokov/zai/glm-5.3-flash:NVFP4/general-purpose": 4,
+  "agent:redokov/deepseek/deepseek-v4.1-flash-1017/": 3,
+  "agent:xiaom/mimo-2.6-pro/general-purpose": 3,
+  "agent:wormsoft/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 3,
+  "agent:redokov/qwen/qwen4-35b-a3b/general-purpose": 2,
+  "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1017:fast/": 2,
+  "agent:redokov/zai/glm-5.3/general-purpose": 1,
+  "agent:deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 1,
+  "agent:wormsoft/deepseek-ai/deepseek-v4.1-flash-1017:fast/general-purpose": 1
+ },
+ "agent_failed_results": {
+  "Agent": 15
+ },
+ "avg_skill_bytes_per_session": 23106,
+ "sessions_loading_skills": 39
+}
