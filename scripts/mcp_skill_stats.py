@@ -23,26 +23,21 @@ M_ERR_ANY = [
     "\u043d\u0435 \u0438\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u0446\u0438\u0440\u043e\u0432\u0430\u043d",  # not identified
     "\u043d\u0435 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d",  # not found
 ]
-SIGNALS = {
-    # signal: (skill, kind, where, regex)
-    "designer_no_disable_dialogs": ("1c-designer-batch", "cmd", re.compile(r"DESIGNER", re.I)),
-    "designer_aborted_or_not_identified": ("1c-designer-batch", "res", re.compile(
-        r"Command aborted|\u043d\u0435 \u0438\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u0446\u0438\u0440\u043e\u0432\u0430\u043d")),
-    "unicode_encode_error": ("1c-cyrillic-safe-ops", "res", re.compile(r"UnicodeEncodeError|'charmap' codec")),
-    "api_method_not_found": ("bsl-platform-context", "res", re.compile(
-        r"\u041c\u0435\u0442\u043e\u0434 \u043e\u0431\u044a\u0435\u043a\u0442\u0430 \u043d\u0435 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d")),
-    "kill_1cv8": ("1c-destructive-ops-guard", "cmd", re.compile(
-        r"(taskkill|pkill|kill\b)[^\n]{0,80}(1cv8|1cv8c|1cv8\.exe)", re.I)),
-    "db_ruined": ("1c-destructive-ops-guard", "res", re.compile(
-        r"\u0411\u0430\u0437\u0430 \u0440\u0430\u0437\u0440\u0443\u0448\u0435\u043d\u0430")),
-    "load_without_update": ("db-load-xml", "cmd", re.compile(r"LoadConfigFromFiles", re.I)),
-    "bsl_edited": ("bsl-ls", "path", re.compile(r"\.(bsl|os)$", re.I)),
-    "vanessa_run": ("vanessa-automation", "cmd", re.compile(r"vanessa|run_va_feature|\.feature", re.I)),
-    "skd_or_xdto": ("skd-info", "path", re.compile(r"\.xml$", re.I)),
+SIGNALS = {  # signal -> skill
+    "designer_no_disable_dialogs": "1c-designer-batch",
+    "designer_error": "1c-designer-batch",
+    "load_without_update": "db-load-xml",
+    "vanessa_run": "vanessa-automation",
+    "unicode_encode_error": "1c-cyrillic-safe-ops",
+    "api_method_not_found": "bsl-platform-context",
+    "kill_1cv8": "1c-destructive-ops-guard",
+    "bsl_edited": "bsl-ls",
 }
-# signals where the regex alone is not a violation; extra check in code
-EXTRA = {"designer_no_disable_dialogs": re.compile(r"DisableStartupDialogs", re.I)}
-
+SIGNALS_RX = {
+    "designer_error": re.compile(r"Command aborted|\u043d\u0435 \u0438\u0434\u0435\u043d\u0442\u0438\u0444\u0438\u0446\u0438\u0440\u043e\u0432\u0430\u043d"),
+    "unicode_encode_error": re.compile(r"UnicodeEncodeError|'charmap' codec"),
+    "api_method_not_found": re.compile(r"\u041c\u0435\u0442\u043e\u0434 \u043e\u0431\u044a\u0435\u043a\u0442\u0430 \u043d\u0435 \u043e\u0431\u043d\u0430\u0440\u0443\u0436\u0435\u043d"),
+}
 TOP_KW = {  # distinctive task keywords -> skill
     "vanessa": ("vanessa-automation", r"vanessa|gherkin|\.feature\b"),
     "xdto": ("xdto-info", r"\bXDTO\b"),
@@ -238,7 +233,9 @@ def main():
                     tools[name] += 1
                     mm["calls"] += 1
                     kind, server, tool, key = classify_call(name, args)
-                    cmd = args.get("command") if isinstance(args.get("command"), str) else None
+                    nested = args.get("args") if isinstance(args.get("args"), dict) else {}
+                    cmd = args.get("command") if isinstance(args.get("command"), str) else (
+                        nested.get("command") if isinstance(nested.get("command"), str) else None)
                     pth = args.get("path") if isinstance(args.get("path"), str) else None
                     rec = {"kind": kind, "server": server, "tool": tool, "key": key, "name": name,
                            "idx": idx, "cmd": cmd, "path": pth, "args": args}
@@ -261,6 +258,8 @@ def main():
                                                   {"loads": 0, "sessions": set(), "bytes": 0})
                             sk["loads"] += 1
                             sk["sessions"].add(sess_id)
+                    if name in ("edit", "write") and pth and re.search(r"\.(bsl|os)$", pth, re.I):
+                        sig_at["bsl_edited"].append(idx)
                     if name == "read":
                         s = skill_of_path(pth)
                         if s:
@@ -274,19 +273,8 @@ def main():
                             except OSError:
                                 pass
                             total_skill_bytes[sess_id] += sk["bytes"]
-                    # command / path signals
-                    hay_cmd = cmd if cmd else ""
-                    for sig, (sk, where, rx) in SIGNALS.items():
-                        hay = hay_cmd if where == "cmd" else (pth or "") if where == "path" else None
-                        if hay is None:
-                            continue
-                        if sig == "designer_no_disable_dialogs" and not re.search(r"1cv8", hay_cmd or "", re.I):
-                            continue
-                        if rx.search(hay):
-                            if sig == "designer_no_disable_dialogs" and EXTRA[sig].search(hay_cmd or ""):
-                                continue
-                            sig_at[sig].append(idx)
-                    if re.search(r"1cv8|\.bsl|/cfe/|\\cfe\\|\b1C\b|1\u0421", hay_cmd + " " + (pth or ""), re.I):
+                    if re.search(r"1cv8|\.bsl|/cfe/|\\cfe\\|\b1C\b|1\u0421", (cmd or "") + " " + (pth or ""), re.I):
+                        is_one_c = True
                         is_one_c = True
                 continue
             if role == "toolResult":
@@ -299,10 +287,43 @@ def main():
                     tool_err[tn] += 1
                 if tn in ("Agent", "SubagentWorkflow") and (bad or not rtext.strip() or rtext.strip() in ("null", "Skipped by user.")):
                     agent_fail[tn] += 1
-                for sig, (sk, where, rx) in SIGNALS.items():
-                    if where == "res" and rx.search(rtext[:6000]):
-                        sig_at[sig].append(idx)
         fh.close()
+
+        # --- strict signals: only real launches and the result of that very call ---
+        MON = re.compile(r"(\bgrep\b|\brg\b|\bcat\b|\bsed\b|\bhead\b|\btail\b|\bps\b|\bls\b|\becho\b|\bfind\b|\bwc\b|tasklist)", re.I)
+        WRAP = re.compile(r"(designer_ps|db-load-xml|load_extension|load_ext_full)", re.I)
+        RUN = re.compile(r"\bpython3?\b|\bbash\b|\bsh\b|powershell|\.py\b|\.sh\b", re.I)
+        load_seen = False
+        upd_seen = False
+        for cid, rec in calls.items():
+            low = rec["cmd"] or ""
+            rbad, rtext = results.get(cid, (False, ""))
+            mon = bool(MON.search(low))
+            launched_1c = bool(re.search(r"\b1cv8[a-z]*\b|\bibcmd\b", low)) and not mon
+            launched_designer = launched_1c and bool(re.search(r"DESIGNER", low))
+            if re.search(r"UpdateDBCfg|-UpdateDB\b", low) and not mon:
+                upd_seen = True
+            if launched_designer:
+                if not re.search(r"DisableStartupDialogs", low, re.I):
+                    sig_at["designer_no_disable_dialogs"].append(rec["idx"])
+                if re.search(r"LoadConfigFromFiles", low, re.I):
+                    load_seen = True
+                if rbad and SIGNALS_RX["designer_error"].search(rtext[:8000]):
+                    sig_at["designer_error"].append(rec["idx"])
+            if not mon and WRAP.search(low) and re.search(r"LoadConfigFromFiles|\.ps1|\.py", low):
+                load_seen = True
+            if not mon and RUN.search(low) and re.search(r"run_va_feature|vrunner|run1\.sh|TestManager|RunFeature", low, re.I):
+                sig_at["vanessa_run"].append(rec["idx"])
+            if re.search(r"\bpython3?\b", low) and SIGNALS_RX["unicode_encode_error"].search(rtext[:8000]):
+                sig_at["unicode_encode_error"].append(rec["idx"])
+            runtime = launched_1c or (not mon and re.search(r"vrunner|run_va_feature|run1\.sh|ibcmd", low)) \
+                or rec["server"] in ("local_mcp", "local-mcp") or "vanessa" in (rec["tool"] or "").lower()
+            if runtime and SIGNALS_RX["api_method_not_found"].search(rtext[:8000]):
+                sig_at["api_method_not_found"].append(rec["idx"])
+            if not mon and re.search(r"(taskkill|pkill|kill\b)[^\n]{0,80}(1cv8|1cv8c)", low, re.I):
+                sig_at["kill_1cv8"].append(rec["idx"])
+        if load_seen and not upd_seen:
+            sig_at["load_without_update"].append(idx)
 
         mk = model or ("?", "?")
         models[mk]["sessions"] += 1
@@ -316,7 +337,7 @@ def main():
                 kw[k]["sessions"].add(sess_id)
                 if sk not in loaded_at:
                     kw[k]["missed"].add(sess_id)
-        for sig, (sk, _, _) in SIGNALS.items():
+        for sig, sk in SIGNALS.items():
             hits = sig_at.get(sig)
             if not hits:
                 continue
@@ -383,7 +404,7 @@ def main():
                            missed_sessions=len(v.get("missed", set())), late_sessions=len(v.get("late", set())),
                            post_sessions=len(v.get("post", set())))
                    for k, v in sorted(skill.items(), key=lambda kv: -kv[1]["loads"])},
-        "signals": {k: dict(hits=v["hits"], sessions=len(v["sessions"]), skill=signals[k] and SIGNALS[k][0],
+        "signals": {k: dict(hits=v["hits"], sessions=len(v["sessions"]), skill=SIGNALS[k],
                             missed=len(v["missed"]), late=len(v["late"]), post=len(v["post"]))
                     for k, v in sorted(signals.items(), key=lambda kv: -kv[1]["hits"])},
         "task_keywords": {k: dict(skill=TOP_KW[k][0], sessions=len(v["sessions"]), missed=len(v["missed"]))
@@ -393,10 +414,20 @@ def main():
                                      skill_per_sess=round(v["skill_loads"] / v["sessions"], 2) if v["sessions"] else 0,
                                      in_tokens=v["in"], out_tokens=v["out"], cost=round(v["cost"], 2))
                    for k, v in sorted(models.items(), key=lambda kv: -kv[1]["sessions"])},
+        "mcp_total_calls": sum(v["calls"] for v in mcp.values()),
+        "mcp_attention_err": sum(err_cats[k] for k in ("args_shape", "gateway_misuse", "lazy_not_connected")),
+        "models_by_name": {},
         "agents": dict(agents.most_common()), "agent_failed_results": dict(agent_fail),
         "avg_skill_bytes_per_session": int(sum(total_skill_bytes.values()) / len(total_skill_bytes)) if total_skill_bytes else 0,
         "sessions_loading_skills": len(total_skill_bytes),
     }
+    by = collections.defaultdict(lambda: [0, 0, 0, 0, 0])
+    for k, v in models.items():
+        b = by[k[1]]
+        b[0] += v["sessions"]; b[1] += v["mcp"]; b[2] += v["mcp_err"]; b[3] += v["mcp_miss"]; b[4] += v["skill_loads"]
+    out["models_by_name"] = {n: dict(sessions=b[0], mcp=b[1], mcp_err=b[2], miss=b[3], skill=b[4],
+                                     skill_per_sess=round(b[4] / b[0], 2) if b[0] else 0)
+                             for n, b in sorted(by.items(), key=lambda kv: -kv[1][0])}
     if a.out:
         with open(a.out, "w", encoding="utf-8") as f:
             json.dump(out, f, ensure_ascii=False, indent=1)

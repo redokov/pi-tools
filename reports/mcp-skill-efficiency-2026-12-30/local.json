@@ -1,21 +1,21 @@
 {
  "root": "C:/Users/r.edokov/.pi/agent/sessions",
  "days": 30.0,
- "files": 744,
- "sessions": 744,
- "one_c_sessions": 264,
- "one_c_zero_skill": 226,
+ "files": 746,
+ "sessions": 746,
+ "one_c_sessions": 290,
+ "one_c_zero_skill": 253,
  "tools": {
-  "bash": 28974,
-  "read": 4741,
-  "mcp__ssh_komus": 4566,
-  "edit": 1670,
-  "write": 1591,
-  "Agent": 705,
+  "bash": 29007,
+  "read": 4743,
+  "mcp__ssh_komus": 4577,
+  "edit": 1671,
+  "write": 1594,
+  "Agent": 706,
   "mcp": 618,
   "mcp__local_mcp": 588,
   "grep": 539,
-  "get_subagent_result": 256,
+  "get_subagent_result": 257,
   "mcp__rlm_tools_bsl": 227,
   "mcp__bsl_platform_context": 136,
   "find": 69,
@@ -43,8 +43,8 @@
   "mash": 1
  },
  "tool_err": {
-  "bash": 1954,
-  "mcp__ssh_komus": 558,
+  "bash": 1959,
+  "mcp__ssh_komus": 559,
   "mcp__rlm_tools_bsl": 192,
   "edit": 185,
   "mcp": 157,
@@ -56,8 +56,8 @@
   "grep": 10,
   "mcp__bsl_ls": 9,
   "Bash": 8,
+  "get_subagent_result": 6,
   "mcp__v8std": 5,
-  "get_subagent_result": 5,
   "mcp__context7": 3,
   "ls": 2,
   "ssh": 2,
@@ -74,16 +74,16 @@
  },
  "mcp": {
   "ssh_komus/?": {
-   "calls": 4566,
-   "ok": 3856,
-   "err": 710,
+   "calls": 4577,
+   "ok": 3865,
+   "err": 712,
    "repeated": 537,
-   "fallback_bash": 103,
+   "fallback_bash": 104,
    "sessions": 72,
    "top_err": [
     [
      "(empty result)",
-     150
+     151
     ],
     [
      "Failed to call tool: Request timed out Expected parameters: command (string) *required* - Shell command to ",
@@ -1440,11 +1440,11 @@
  },
  "mcp_by_server": {
   "ssh_komus": {
-   "calls": 4566,
-   "ok": 3856,
-   "err": 710,
+   "calls": 4577,
+   "ok": 3865,
+   "err": 712,
    "repeated": 537,
-   "fallback_bash": 103,
+   "fallback_bash": 104,
    "sessions": 72
   },
   "local_mcp": {
@@ -1667,8 +1667,8 @@
  "mcp_err_categories": {
   "args_shape": 447,
   "tool_runtime": 274,
-  "other": 178,
-  "empty_result": 160,
+  "other": 179,
+  "empty_result": 161,
   "gateway_misuse": 52,
   "lazy_not_connected": 44,
   "timeout": 23,
@@ -1716,8 +1716,8 @@
   },
   "ssh_komus": {
    "tool_runtime": 208,
-   "empty_result": 152,
-   "other": 147,
+   "empty_result": 153,
+   "other": 148,
    "args_shape": 134,
    "gateway_misuse": 26,
    "timeout": 21,
@@ -1915,75 +1915,51 @@
   }
  },
  "signals": {
-  "vanessa_run": {
-   "hits": 3000,
-   "sessions": 118,
-   "skill": "vanessa-automation",
-   "missed": 118,
-   "late": 0,
-   "post": 0
-  },
   "bsl_edited": {
-   "hits": 300,
-   "sessions": 41,
+   "hits": 51,
+   "sessions": 13,
    "skill": "bsl-ls",
-   "missed": 41,
-   "late": 0,
-   "post": 0
-  },
-  "skd_or_xdto": {
-   "hits": 98,
-   "sessions": 24,
-   "skill": "skd-info",
-   "missed": 24,
-   "late": 0,
-   "post": 0
-  },
-  "kill_1cv8": {
-   "hits": 81,
-   "sessions": 12,
-   "skill": "1c-destructive-ops-guard",
-   "missed": 12,
-   "late": 0,
-   "post": 0
-  },
-  "designer_aborted_or_not_identified": {
-   "hits": 53,
-   "sessions": 32,
-   "skill": "1c-designer-batch",
-   "missed": 32,
-   "late": 0,
-   "post": 0
-  },
-  "designer_no_disable_dialogs": {
-   "hits": 48,
-   "sessions": 14,
-   "skill": "1c-designer-batch",
-   "missed": 14,
-   "late": 0,
-   "post": 0
-  },
-  "load_without_update": {
-   "hits": 45,
-   "sessions": 10,
-   "skill": "db-load-xml",
-   "missed": 10,
-   "late": 0,
-   "post": 0
-  },
-  "api_method_not_found": {
-   "hits": 31,
-   "sessions": 23,
-   "skill": "bsl-platform-context",
-   "missed": 23,
+   "missed": 13,
    "late": 0,
    "post": 0
   },
   "unicode_encode_error": {
-   "hits": 28,
-   "sessions": 26,
+   "hits": 29,
+   "sessions": 27,
    "skill": "1c-cyrillic-safe-ops",
-   "missed": 26,
+   "missed": 27,
+   "late": 0,
+   "post": 0
+  },
+  "vanessa_run": {
+   "hits": 15,
+   "sessions": 4,
+   "skill": "vanessa-automation",
+   "missed": 4,
+   "late": 0,
+   "post": 0
+  },
+  "kill_1cv8": {
+   "hits": 3,
+   "sessions": 1,
+   "skill": "1c-destructive-ops-guard",
+   "missed": 1,
+   "late": 0,
+   "post": 0
+  },
+  "designer_no_disable_dialogs": {
+   "hits": 1,
+   "sessions": 1,
+   "skill": "1c-designer-batch",
+   "missed": 1,
+   "late": 0,
+   "post": 0
+  },
+  "api_method_not_found": {
+   "hits": 1,
+   "sessions": 1,
+   "skill": "bsl-platform-context",
+   "missed": 1,
    "late": 0,
    "post": 0
   }
@@ -2027,28 +2003,28 @@
  },
  "models": {
   "redokov/zai/glm-5.4": {
-   "sessions": 137,
-   "calls": 10772,
-   "mcp": 2520,
-   "mcp_err": 179,
+   "sessions": 138,
+   "calls": 10795,
+   "mcp": 2542,
+   "mcp_err": 181,
    "mcp_miss": 58,
    "skill_loads": 36,
    "skill_per_sess": 0.26,
-   "in_tokens": 71097697,
-   "out_tokens": 9509677,
-   "cost": 1797727361.15
+   "in_tokens": 71176910,
+   "out_tokens": 9540960,
+   "cost": 1806021491.25
   },
   "erpband/zai/glm-5.4": {
-   "sessions": 86,
-   "calls": 6544,
+   "sessions": 87,
+   "calls": 6573,
    "mcp": 936,
    "mcp_err": 90,
    "mcp_miss": 47,
    "skill_loads": 14,
    "skill_per_sess": 0.16,
-   "in_tokens": 35083778,
-   "out_tokens": 3583243,
-   "cost": 1314879669.35
+   "in_tokens": 35151704,
+   "out_tokens": 3607928,
+   "cost": 1316793342.55
   },
   "redokov/deepseek-ai/deepseek-v4.1-flash-1017": {
    "sessions": 83,
@@ -2279,8 +2255,100 @@
    "cost": 267076.64
   }
  },
+ "mcp_total_calls": 6207,
+ "mcp_attention_err": 543,
+ "models_by_name": {
+  "zai/glm-5.4": {
+   "sessions": 307,
+   "mcp": 3878,
+   "mcp_err": 326,
+   "miss": 133,
+   "skill": 54,
+   "skill_per_sess": 0.18
+  },
+  "anthropic/claude-opus-5.5": {
+   "sessions": 149,
+   "mcp": 1122,
+   "mcp_err": 241,
+   "miss": 205,
+   "skill": 57,
+   "skill_per_sess": 0.38
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 90,
+   "mcp": 505,
+   "mcp_err": 88,
+   "miss": 39,
+   "skill": 17,
+   "skill_per_sess": 0.19
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 87,
+   "mcp": 5714,
+   "mcp_err": 513,
+   "miss": 150,
+   "skill": 4,
+   "skill_per_sess": 0.05
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 82,
+   "mcp": 375,
+   "mcp_err": 14,
+   "miss": 3,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "sessions": 17,
+   "mcp": 258,
+   "mcp_err": 24,
+   "miss": 5,
+   "skill": 4,
+   "skill_per_sess": 0.24
+  },
+  "zai/glm-5.3:NVFP4": {
+   "sessions": 6,
+   "mcp": 132,
+   "mcp_err": 14,
+   "miss": 8,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "zai/glm-5.3-flash:NVFP4": {
+   "sessions": 4,
+   "mcp": 426,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "qwen/qwen4-35b-a3b": {
+   "sessions": 2,
+   "mcp": 4,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "zai/glm-5.3": {
+   "sessions": 1,
+   "mcp": 0,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "deepseek-flash": {
+   "sessions": 1,
+   "mcp": 0,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  }
+ },
  "agents": {
-  "agent:redokov/zai/glm-5.4/general-purpose": 104,
+  "agent:redokov/zai/glm-5.4/general-purpose": 105,
   "agent:wormsoft/zai/glm-5.4/general-purpose": 82,
   "agent:redokov/deepseek-ai/deepseek-v4.1-flash-1017/general-purpose": 76,
   "agent:erpband/deepseek-ai/deepseek-v4.1-flash-1214/general-purpose": 49,

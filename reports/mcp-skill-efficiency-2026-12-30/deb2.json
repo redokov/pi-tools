@@ -734,67 +734,19 @@
   }
  },
  "signals": {
-  "vanessa_run": {
-   "hits": 2848,
-   "sessions": 119,
-   "skill": "vanessa-automation",
-   "missed": 119,
-   "late": 0,
-   "post": 0
-  },
   "bsl_edited": {
-   "hits": 979,
-   "sessions": 106,
+   "hits": 210,
+   "sessions": 45,
    "skill": "bsl-ls",
-   "missed": 106,
+   "missed": 45,
    "late": 0,
    "post": 0
   },
-  "skd_or_xdto": {
-   "hits": 176,
-   "sessions": 47,
-   "skill": "skd-info",
-   "missed": 47,
-   "late": 0,
-   "post": 0
-  },
-  "designer_aborted_or_not_identified": {
-   "hits": 33,
-   "sessions": 21,
-   "skill": "1c-designer-batch",
-   "missed": 21,
-   "late": 0,
-   "post": 0
-  },
-  "load_without_update": {
-   "hits": 32,
-   "sessions": 9,
-   "skill": "db-load-xml",
-   "missed": 9,
-   "late": 0,
-   "post": 0
-  },
-  "api_method_not_found": {
-   "hits": 32,
-   "sessions": 17,
-   "skill": "bsl-platform-context",
-   "missed": 17,
-   "late": 0,
-   "post": 0
-  },
-  "kill_1cv8": {
-   "hits": 26,
-   "sessions": 5,
-   "skill": "1c-destructive-ops-guard",
-   "missed": 5,
-   "late": 0,
-   "post": 0
-  },
-  "designer_no_disable_dialogs": {
-   "hits": 21,
-   "sessions": 8,
-   "skill": "1c-designer-batch",
-   "missed": 8,
+  "vanessa_run": {
+   "hits": 1,
+   "sessions": 1,
+   "skill": "vanessa-automation",
+   "missed": 1,
    "late": 0,
    "post": 0
   }
@@ -1102,6 +1054,98 @@
    "in_tokens": 136787,
    "out_tokens": 15249,
    "cost": 1621925.55
+  }
+ },
+ "mcp_total_calls": 564,
+ "mcp_attention_err": 203,
+ "models_by_name": {
+  "zai/glm-5.4": {
+   "sessions": 89,
+   "mcp": 288,
+   "mcp_err": 67,
+   "miss": 67,
+   "skill": 16,
+   "skill_per_sess": 0.18
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1017:fast": {
+   "sessions": 83,
+   "mcp": 290,
+   "mcp_err": 66,
+   "miss": 65,
+   "skill": 4,
+   "skill_per_sess": 0.05
+  },
+  "anthropic/claude-opus-5.5": {
+   "sessions": 61,
+   "mcp": 330,
+   "mcp_err": 35,
+   "miss": 33,
+   "skill": 40,
+   "skill_per_sess": 0.66
+  },
+  "zai/glm-5.3-flash:NVFP4": {
+   "sessions": 38,
+   "mcp": 0,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "zai/glm-5.3:NVFP4": {
+   "sessions": 29,
+   "mcp": 0,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1017": {
+   "sessions": 18,
+   "mcp": 82,
+   "mcp_err": 14,
+   "miss": 13,
+   "skill": 2,
+   "skill_per_sess": 0.11
+  },
+  "qwen/qwen4-35b-a3b": {
+   "sessions": 18,
+   "mcp": 84,
+   "mcp_err": 17,
+   "miss": 16,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "zai/glm-5.3": {
+   "sessions": 13,
+   "mcp": 20,
+   "mcp_err": 4,
+   "miss": 4,
+   "skill": 5,
+   "skill_per_sess": 0.38
+  },
+  "deepseek-ai/deepseek-v4.1-flash-1214": {
+   "sessions": 3,
+   "mcp": 0,
+   "mcp_err": 0,
+   "miss": 0,
+   "skill": 0,
+   "skill_per_sess": 0.0
+  },
+  "xiaomi/mimo-v2.6-pro": {
+   "sessions": 1,
+   "mcp": 12,
+   "mcp_err": 1,
+   "miss": 1,
+   "skill": 1,
+   "skill_per_sess": 1.0
+  },
+  "anthropic/claude-fable-5.1": {
+   "sessions": 1,
+   "mcp": 22,
+   "mcp_err": 4,
+   "miss": 4,
+   "skill": 0,
+   "skill_per_sess": 0.0
   }
  },
  "agents": {
