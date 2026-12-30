@@ -29,6 +29,7 @@ Read one more, only when the task needs it:
 - Reference data and documents are created through regular forms (Vanessa scenarios), never by direct writes.
 - After editing a .bsl file, run the syntax check named in the task (bsl-ls `bsl_analyze` or /CheckModules). A check that reports "0 files" is not a result.
 - Platform API names are verified with `mcp__bsl_platform_context` (search / getMember), not from memory.
+- To find where a method, object or register is used in a large configuration, use `mcp__rlm_tools_bsl` when it is enabled in the project: rlm_start(project, query) -> session_id, rlm_execute(code, session_id), rlm_end(session_id). Registered projects: komus-erp, komus-agregator, baltika-erp, baltika-mkkmp, baltika-kku. One wrong-argument error: read the schema with `mcp describe`, then one retry.
 - Same error twice in a row: stop, report the exact error text and what you tried. Do not loop.
 - Commit with `git commit -F <file>` in the format `<Fixed|Added|Refactored>: <Imperative subject>` (type + colon + space + subject <= 50 chars), footer with the task key. No merge into the main branch, no --amend, no --force.
 

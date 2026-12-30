@@ -319,5 +319,12 @@ pi-subagents лежат в `%TEMP%` и удаляются при перезаг�
   `~/.config/rlm-tools-bsl/index.bak-v1.36`.
 - Индексы пересобраны (`scripts/rlm_rebuild_indexes.py`): APKTechPlan — 1 с, APKModSrc — 25 с.
   Проект `komus-erpuh3` пропущен: путь `c:/MyProjects/Комус/src` не существует.
-- Сервер остаётся отключённым в `~/.pi/agent/mcp.json`. Для использования в ролях его нужно
+- Сервер отключён глобально (`~/.pi/agent/mcp.json`) и включён по проектам: `C:/MyProjects/komus/.pi/mcp.json`
+  (вместе с имевшимся там `v8std`) и `C:/MyProjects/Baltika/.pi/mcp.json` (создан). Проверено `pi mcp list`:
+  в обоих проектах `rlm-tools-bsl: connected, 6 tools`.
+- Зарегистрированные проекты в rlm (`rlm_projects`): `komus-erp` → `C:/MyProjects/komus-cf`,
+  `komus-agregator` → `C:/MyProjects/komus-code/src/cfe/Агрегатор`, `komus-ef-erpuh` → `C:/MyProjects/komus-code/src/cfe/EF_ERPUH_10072601_2`,
+  `baltika-erp` → `C:/MyProjects/ERPsrc`, `baltika-mkkmp` → `C:/MyProjects/MukaSrcs`, `baltika-kku` → `C:/MyProjects/KKUSrc/ERPBandCfeSrc`.
+- Пароль новых проектов rlm: `rlm` (локальный сервис, нужен только для управления индексами через MCP).
+- Прежняя запись `komus-erpuh3` (путь не существует) осталась: удаление требует её текущего пароля.
   включить в проекте (`.pi/mcp.json`) и указать точную форму вызова в задании.
