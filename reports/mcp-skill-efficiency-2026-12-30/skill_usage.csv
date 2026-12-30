@@ -1,0 +1,137 @@
+skill,pack,read_sessions,read_last30,script_sessions,path_refs,task_mentions,tier,note
+bsl-ls,1c,27,4,0,34,243,A,demand >> reads
+db-load-xml,1c,11,0,53,63,54,A,demand >> reads
+vanessa-automation,1c,43,17,0,64,69,A,
+img-ocr,core,55,0,64,64,17,A,"read before, not in last 30 days"
+epf-build,1c,12,0,34,45,48,A,demand >> reads
+llm-wiki,core,29,8,0,11,75,A,
+1c-roundtrip-verify,1c,5,0,37,13,16,A,demand >> reads
+db-cfe-admin,1c,7,0,21,25,13,A,"read before, not in last 30 days"
+db-dump-xml,1c,6,0,22,21,8,A,"read before, not in last 30 days"
+verification-before-completion,core,38,35,0,0,3,A,
+cfe-borrow,1c,11,2,12,11,13,A,
+meta-compile,1c,6,0,14,10,11,A,"read before, not in last 30 days"
+cfe-patch-method,1c,11,0,7,13,12,A,"read before, not in last 30 days"
+cfe-validate,1c,6,0,11,10,8,A,"read before, not in last 30 days"
+form-add,1c,6,0,13,13,1,A,"read before, not in last 30 days"
+1c-cli-ops,global,2,0,0,13,14,A,demand >> reads
+vanessa-mcp,global,6,6,7,8,4,A,
+form-validate,1c,4,0,13,6,6,A,"read before, not in last 30 days"
+unattended-night-run,global,41,7,0,12,5,A,
+form-compile,1c,4,0,6,7,10,A,"read before, not in last 30 days"
+subagent-orchestration-rules,core,15,7,0,7,7,A,
+epf-init,1c,10,0,0,20,1,A,"read before, not in last 30 days"
+epf-run-debug,1c,4,0,3,8,10,A,"read before, not in last 30 days"
+token-efficient-workflow,core,11,5,0,7,7,A,
+1c-cyrillic-safe-ops,1c,8,0,0,3,16,A,"read before, not in last 30 days"
+1c-designer-batch,1c,3,0,7,7,5,A,"read before, not in last 30 days"
+1c-commandline,1c,4,1,0,14,3,A,
+cfe-init,1c,10,0,5,8,4,A,"read before, not in last 30 days"
+web-publish,1c,2,0,8,2,6,A,"read before, not in last 30 days"
+cost-efficient-subagent,core,16,7,0,6,2,A,
+ru-text,1c,9,6,0,2,6,A,
+epf-dump,1c,4,0,6,7,1,A,"read before, not in last 30 days"
+form-edit,1c,1,0,7,5,2,A,"read before, not in last 30 days"
+orchestrator-subagents-erpband,global,7,7,0,4,1,A,
+db-create,1c,3,0,6,6,0,A,"read before, not in last 30 days"
+bash-diagnose-fail,core,3,0,0,2,10,B,demand >> reads
+db-update,1c,5,0,3,4,4,A,"read before, not in last 30 days"
+bash-before-subagent,core,14,6,0,4,0,A,
+web-info,1c,1,0,4,4,2,B,"read before, not in last 30 days"
+role-compile,1c,1,0,2,1,7,B,demand >> reads
+data-separation,1c,1,0,0,3,7,B,demand >> reads
+query-optimize,1c,1,0,0,4,6,B,demand >> reads
+meta-validate,1c,0,0,5,1,4,B,"demand, never read"
+api-design,1c,2,0,0,3,6,B,"read before, not in last 30 days"
+1c-destructive-ops-guard,1c,7,1,0,5,2,A,
+1c-headless-capability,1c,1,0,0,3,5,B,demand >> reads
+document-posting,1c,1,0,0,2,6,B,demand >> reads
+register-design,1c,1,0,0,2,6,B,demand >> reads
+plan-writing,core,8,7,0,0,0,B,
+db-run,1c,4,0,3,4,0,A,"read before, not in last 30 days"
+meta-info,1c,2,0,3,4,0,B,"read before, not in last 30 days"
+skd-compile,1c,1,0,1,3,3,B,"read before, not in last 30 days"
+web-test,1c,0,0,0,0,7,D,"demand, never read"
+erpuh3-web,1c,8,0,0,5,1,A,"read before, not in last 30 days"
+db-dump-dt,1c,3,0,3,3,0,B,"read before, not in last 30 days"
+db-dump-cf,1c,0,0,4,2,0,B,"scripts/path used, text not read"
+check-modules,1c,0,0,0,3,3,B,"demand, never read"
+db-load-git,1c,2,0,2,3,0,B,"read before, not in last 30 days"
+db-repo,1c,1,0,1,2,2,B,"read before, not in last 30 days"
+bsp-patterns,1c,1,0,0,2,3,B,"read before, not in last 30 days"
+plantuml-render-verify,global,1,1,0,4,0,B,
+transactions-locks,1c,1,0,0,4,1,B,"read before, not in last 30 days"
+db-list,1c,5,0,0,3,1,B,"read before, not in last 30 days"
+support-edit,1c,3,0,2,2,0,B,"read before, not in last 30 days"
+img-grid,1c,1,0,1,1,2,B,"read before, not in last 30 days"
+1c-enterprise,1c,1,0,0,4,0,B,"read before, not in last 30 days"
+erf-validate,1c,1,0,0,4,0,B,"read before, not in last 30 days"
+cf-init,1c,0,0,2,2,0,B,no demand in logs
+code-reviewer,core,6,0,0,2,1,B,"read before, not in last 30 days"
+software-architecture,dev,3,2,0,0,1,B,
+python-pro,python,2,2,0,0,1,C,
+meta-remove,1c,1,0,2,1,0,B,"read before, not in last 30 days"
+subsystem-compile,1c,1,0,2,1,0,B,"read before, not in last 30 days"
+cf-info,1c,1,0,1,2,0,B,"read before, not in last 30 days"
+erf-init,1c,1,0,0,3,0,B,"read before, not in last 30 days"
+interface-edit,1c,1,0,0,1,2,C,"read before, not in last 30 days"
+object-events,1c,1,0,0,2,1,B,"read before, not in last 30 days"
+security-auth-crypto,1c,1,0,0,2,1,B,"read before, not in last 30 days"
+cf-edit,1c,0,0,1,2,0,B,no demand in logs
+db-load-dt,1c,0,0,1,2,0,B,no demand in logs
+web-unpublish,1c,0,0,1,1,1,C,no demand in logs
+interface-validate,1c,0,0,0,1,2,C,no demand in logs
+skills-cost-audit,core,0,0,0,2,1,C,no demand in logs
+dispatching-parallel-agents,core,2,1,0,0,1,C,
+epf-build-validate,1c,2,0,0,2,0,B,"read before, not in last 30 days"
+epf-validate,1c,1,0,1,1,0,B,"read before, not in last 30 days"
+subsystem-edit,1c,1,0,1,1,0,B,"read before, not in last 30 days"
+logika,core,1,0,0,1,1,C,"read before, not in last 30 days"
+meta-edit,1c,0,0,1,1,0,C,no demand in logs
+role-validate,1c,0,0,1,1,0,C,no demand in logs
+1c-dev-standard,global,0,0,0,1,1,C,no demand in logs
+1c-testing,1c,0,0,0,2,0,C,no demand in logs
+bash-pro,core,0,0,0,1,1,C,no demand in logs
+cfe-diff,1c,0,0,0,0,2,D,no demand in logs
+form-patterns,1c,0,0,0,2,0,C,no demand in logs
+role-edit,1c,0,0,0,0,2,D,no demand in logs
+form-info,1c,1,0,1,0,0,C,"read before, not in last 30 days"
+1c-code-review,1c,1,0,0,1,0,C,"read before, not in last 30 days"
+epf-bsp-init,1c,1,0,0,0,1,C,"read before, not in last 30 days"
+skill-creator,dev,1,0,0,0,1,C,"read before, not in last 30 days"
+subagent-driven-development,core,1,0,0,0,1,C,"read before, not in last 30 days"
+subsystem-validate,1c,0,0,1,0,0,C,no demand in logs
+db-load-cf,1c,0,0,0,1,0,C,no demand in logs
+debugging-strategies,core,0,0,0,0,1,D,no demand in logs
+filesystem-context,dev,0,0,0,0,1,D,no demand in logs
+mxl-compile,1c,0,0,0,1,0,C,no demand in logs
+python-packaging,python,0,0,0,0,1,D,no demand in logs
+python-testing-patterns,python,0,0,0,0,1,D,no demand in logs
+ralph-loop,core,0,0,0,0,1,D,no demand in logs
+sql-pro,core,0,0,0,0,1,D,no demand in logs
+epf-bsp-add-command,1c,1,0,0,0,0,C,"read before, not in last 30 days"
+erf-dump,1c,1,0,0,0,0,C,"read before, not in last 30 days"
+architecture-decision-records,dev,0,0,0,0,0,D,no demand in logs
+cf-validate,1c,0,0,0,0,0,D,no demand in logs
+erf-build,1c,0,0,0,0,0,D,no demand in logs
+form-decompile,1c,0,0,0,0,0,D,no demand in logs
+form-remove,1c,0,0,0,0,0,D,no demand in logs
+help-add,1c,0,0,0,0,0,D,no demand in logs
+meta-decompile,1c,0,0,0,0,0,D,no demand in logs
+mxl-decompile,1c,0,0,0,0,0,D,no demand in logs
+mxl-info,1c,0,0,0,0,0,D,no demand in logs
+mxl-validate,1c,0,0,0,0,0,D,no demand in logs
+role-info,1c,0,0,0,0,0,D,no demand in logs
+skd-decompile,1c,0,0,0,0,0,D,no demand in logs
+skd-edit,1c,0,0,0,0,0,D,no demand in logs
+skd-info,1c,0,0,0,0,0,D,no demand in logs
+skd-validate,1c,0,0,0,0,0,D,no demand in logs
+subsystem-info,1c,0,0,0,0,0,D,no demand in logs
+template-add,1c,0,0,0,0,0,D,no demand in logs
+template-remove,1c,0,0,0,0,0,D,no demand in logs
+web-stop,1c,0,0,0,0,0,D,no demand in logs
+xdto-compile,1c,0,0,0,0,0,D,no demand in logs
+xdto-decompile,1c,0,0,0,0,0,D,no demand in logs
+xdto-edit,1c,0,0,0,0,0,D,no demand in logs
+xdto-info,1c,0,0,0,0,0,D,no demand in logs
+xdto-validate,1c,0,0,0,0,0,D,no demand in logs
